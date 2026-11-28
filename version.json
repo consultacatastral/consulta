@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v167",
- "seq": 167,
- "fecha": "2026-11-27",
- "archivo": "app-v167.html",
- "tam": 2421435,
- "sha256": "748923327c0a0129c186e812e30e9c56688eac631fea3cbf7e90170368795dfd",
- "notas": "",
+ "v": "v170",
+ "seq": 170,
+ "fecha": "2026-11-28",
+ "archivo": "app-v170.html",
+ "tam": 2424975,
+ "sha256": "ac44d6a85667c6915b13672ebf3171f26d01badef4703209b1301a03e483eff9",
+ "notas": "- Se mejoró la integración con la herramienta de \"consulta normativa\"",
  "llave": "p",
- "firma": "pbXYrTEMep4JhabUfqcw2e8AJZpR5DQebdm05X2klAndniai0D0RskpkBkGql9+ruTh7iCmYNl+DD2ZBsbT5cw=="
+ "firma": "+CmUvcTac897g7trCgO+qWLFvxsdMGPZWxD8AXpwwLXzdVgqE1jK/vUykAVstmfYgHSt315pyF183JgYmK9ruA=="
 }

@@ -3,15 +3,15 @@
  "herr": {
   "normativa": {
    "nom": "Consulta Normativa",
-   "v": "v7",
-   "seq": 7,
+   "v": "v13",
+   "seq": 13,
    "fecha": "2026-11-28",
-   "archivo": "normativa-v7.html",
-   "tam": 1736104,
-   "sha256": "3910066062e415df7ec5fb5347c58eaf331ab4ca5f4b57791b852317edce53e5",
-   "notas": "",
+   "archivo": "normativa-v13.html",
+   "tam": 1820546,
+   "sha256": "d54555ad038d24d8ab5511ec077eab477e62ea935323f8a9372206cf0e7751ca",
+   "notas": "- Se mejoró la interfaz de usuario general\n- También el formato de las impresiones\n- Se agrego lector de voz y código QR directo al articulo citado\n- Corrección de bugs",
    "llave": "p",
-   "firma": "DZ/Ggo4u1TQawv4n9Z0fwQMuXiR5mDfyFgq38gHm5/ebR9w/JxD9SnERcHyTxNR3WKhqAJ3y+ncbwBoukAjhyw=="
+   "firma": "23OUawyKhRV0GzzdQ+jFR+1wpC6924TQu/J/NprQ5/hWR72NFOk4MD+UTsPBtP7432cvx6PcGas9Wt5/zyPNZw=="
   }
  }
 }
