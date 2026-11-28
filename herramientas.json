@@ -4,14 +4,38 @@
   "normativa": {
    "nom": "Consulta Normativa",
    "v": "v13",
-   "seq": 13,
+   "seq": 14,
    "fecha": "2026-11-28",
    "archivo": "normativa-v13.html",
-   "tam": 1820546,
-   "sha256": "d54555ad038d24d8ab5511ec077eab477e62ea935323f8a9372206cf0e7751ca",
-   "notas": "- Se mejoró la interfaz de usuario general\n- También el formato de las impresiones\n- Se agrego lector de voz y código QR directo al articulo citado\n- Corrección de bugs",
+   "tam": 1702386,
+   "sha256": "3660c6f27008e60b7721320398309348c50dc602d52eaf6bde3c576e021f4a4a",
+   "notas": "",
    "llave": "p",
-   "firma": "23OUawyKhRV0GzzdQ+jFR+1wpC6924TQu/J/NprQ5/hWR72NFOk4MD+UTsPBtP7432cvx6PcGas9Wt5/zyPNZw=="
+   "firma": "kHDm/uO1+hd34jCIfL5P/BZOoRxwWIiaICRcB7h+sEy5EACeoTKNIXpMlJmkgn5+Yo6/Tx8ZdNlpJBDx1JP5hA=="
+  },
+  "tarifaria": {
+   "nom": "Consulta Tarifaria",
+   "v": "v3",
+   "seq": 3,
+   "fecha": "2026-11-28",
+   "archivo": "tarifaria-v3.html",
+   "tam": 2436768,
+   "sha256": "819015c1588f149517cb4b67d27aef3a864c0c6301bf9150bc9241cf3da00a29",
+   "notas": "",
+   "llave": "p",
+   "firma": "AQLwu96IamwH9Lv4qAqJlvDIBbTphjpPBL1beyvUwMfn0aKCVQcCF2YMorzGt+fM8dIlqQmqZqYAzoSWca79cA=="
+  },
+  "solapa": {
+   "nom": "Solapa Automática",
+   "v": "v3",
+   "seq": 3,
+   "fecha": "2026-11-28",
+   "archivo": "solapa-v3.html",
+   "tam": 2436441,
+   "sha256": "f0922757c92655e5921e354e8994ba524822a4d3914f7b454145fedd03ad5605",
+   "notas": "",
+   "llave": "p",
+   "firma": "a3h6k3X7y3v3q30tq5kE2hi/UbO3dRy5wJa+VqVXac0hhExFJjy0d+DvpGS8ox9bRzLZTwtRi6fIVoIo8ys+/A=="
   }
  }
 }
