@@ -1,0 +1,48 @@
+name: Firmar y publicar
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html']
+  workflow_dispatch:
+    inputs:
+      notas:
+        description: 'Notas de la versión (opcional)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: firmar
+  cancel-in-progress: false
+
+jobs:
+  firmar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install cryptography
+
+      - name: Firmar
+        id: firma
+        env:
+          FIRMA_LLAVE: ${{ secrets.FIRMA_LLAVE }}
+          NOTAS: ${{ github.event.inputs.notas }}
+          SOLO_PROBAR_LLAVE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+        run: python .github/scripts/firmar.py
+
+      - name: Guardar
+        if: steps.firma.outputs.cambios != ''
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add version.json herramientas.json
+          git commit -m "Firma: ${{ steps.firma.outputs.cambios }}"
+          git push
