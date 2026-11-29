@@ -36,6 +36,18 @@
    "notas": "",
    "llave": "p",
    "firma": "YKc6+k0ZNhjnTeklY0eOEZlXNmZgs/cmphX21gCjE7cU5ZUWCQ4BYKBcjR5fvUCFYZBLRhtTevrHCtJ3+x0sxw=="
+  },
+  "solicitud": {
+   "nom": "Solicitud Multitrámite",
+   "v": "v0",
+   "seq": 0,
+   "fecha": "",
+   "archivo": "",
+   "tam": 0,
+   "sha256": "",
+   "notas": "",
+   "llave": "p",
+   "firma": ""
   }
  }
 }
