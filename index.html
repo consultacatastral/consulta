@@ -1,61 +1,480 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <title>Consulta Catastral · Guadalajara</title>
-<meta name="description" content="Herramienta pública, gratuita y no oficial para consultar la información catastral y normativa de predios en Guadalajara.">
-<meta name="theme-color" content="#0f766e">
+<meta name="description" content="Herramientas públicas, gratuitas y no oficiales para consultar predios de Guadalajara: datos catastrales, normas, precálculo, solapa y solicitud.">
+<meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101214" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Consulta Catastral">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icono-180.png">
 <link rel="manifest" href="manifest.webmanifest">
-<style>
-:root{--ink:#1e293b;--mute:#64748b;--line:#e2e8f0;--paper:#fff;--wash:#f8fafc;--brand:#c2410c;--brand-soft:#fff7ed;--brand-line:#fed7aa;--green-ink:#0f766e;--green-soft:#f0fdfa;--green-line:#99f6e4}
-*{box-sizing:border-box}
-body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);line-height:1.55;
- background:radial-gradient(circle at 15% -8%,#fdf1e8 0,transparent 40%),radial-gradient(circle at 90% -5%,#eef5fb 0,transparent 36%),var(--wash);min-height:100vh}
-.w{max-width:660px;margin:0 auto;padding:34px 16px 48px}
-.hd{display:flex;gap:16px;align-items:center}.hd img{width:64px;height:64px;flex:none}
-.kick{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700}
-h1{font-size:26px;margin:2px 0 0;letter-spacing:-.01em}.m{color:var(--mute);font-size:14px}
-.c{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0;box-shadow:0 1px 2px rgba(15,23,42,.04)}
-.b{display:block;text-align:center;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;margin:10px 0;border:1px solid var(--green-ink)}
-.b.p{background:var(--green-ink);color:#fff}.b.s{color:var(--green-ink);background:var(--paper)}
-.alt{font-size:13.5px;text-align:center;margin:6px 0 0}.alt a{color:var(--green-ink)}
-.al{border:1px solid var(--brand-line);background:var(--brand-soft);color:#7c2d12;border-radius:12px;padding:12px 14px;font-size:14px}
-.g{border:1px solid var(--green-line);background:var(--green-soft);color:#134e4a;border-radius:12px;padding:12px 14px;font-size:14px;margin-bottom:14px}
-.qr{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.qr img{width:150px;height:150px;background:#fff;border-radius:10px;padding:6px;border:1px solid var(--line)}
-h2{font-size:17px;margin:0 0 8px}ol{padding-left:20px;margin:6px 0}#ver{font-size:13px;color:var(--mute)}
-</style></head><body><div class="w">
-<div class="hd"><img src="icono.svg" alt=""><div><div class="kick">Guadalajara · Datos abiertos</div><h1>Consulta Catastral</h1></div></div>
-<p class="m">Herramienta pública, gratuita y sin fines de lucro para entender qué se puede construir en un predio: datos catastrales, normas del Plan Parcial, restricciones, croquis y más. <span id="ver"></span></p>
-
-<div class="c" id="acciones">
- <a class="b p" id="b-desc" href="consulta-catastral.html" download>💻 Descargar la herramienta</a>
- <p class="m" id="t-desc" style="margin:4px 0 0">Archivo ligero: la primera vez carga la herramienta y después se actualiza sola, siempre con la versión más reciente. Ábrelo con <b>Chrome</b> o <b>Edge</b>.</p>
- <p class="alt" id="t-alt">¿No puedes descargar archivos? <a href="#" class="usar">Úsala en línea</a></p>
-</div>
-
-<div class="c">
- <h2>Cómo usarla</h2>
- <ol>
-  <li><b>Computadora o Android:</b> descarga el archivo y ábrelo con <b>Chrome</b> o <b>Edge</b>. Puedes dejar el archivo en tu Escritorio y agregarla a favoritos con <b>Ctrl + D</b>.</li>
-  <li><b>iPhone:</b> úsala en línea desde <b>Safari</b>. Para tenerla como app: botón compartir → «Agregar a inicio».</li>
-  <li>Si te la mandan por WhatsApp, <b>no la abras en la vista previa</b>: guárdala y ábrela con el navegador.</li>
- </ol>
-</div>
-
-<div class="c qr"><img src="qr-consulta-catastral.png" alt="Código QR de esta página"><div><h2>Compártela</h2><p class="m">Este código lleva a esta página. Úsalo en carteles, tarjetas o mensajes.</p></div></div>
-
-<div class="g"><b>Es gratuita y siempre lo será.</b> No tiene pago único, ni suscripción mensual, ni versión premium. Si pagaste por ella o por una versión parecida, te cobraron algo que es gratis.</div>
-<div class="al"><b>No es oficial.</b> Es un proyecto independiente, sin relación con el Ayuntamiento de Guadalajara ni con ninguna dependencia. Sus resultados son informativos, no vinculantes y no sustituyen dictámenes, certificados ni licencias. Los datos vienen de fuentes públicas.</div>
-<p class="m">Privacidad: esta página no usa cookies, estadísticas ni rastreo, y la herramienta no recaba datos personales. Al abrirla solo se consulta cuál es la versión más reciente.</p>
-</div>
 <script>
-var u=navigator.userAgent||'',ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&'ontouchend' in document),enLinea='consulta-catastral.html';
-if(ios){var a=document.getElementById('acciones');a.innerHTML='<a class="b p usar" href="#">📱 Usar la herramienta</a><p class="m" style="margin:4px 0 0">En iPhone se usa en línea desde Safari. Para tenerla como app: botón compartir → «Agregar a inicio».</p>';}
-function liga(){document.querySelectorAll('.usar').forEach(function(x){x.href=enLinea;});}liga();
-fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(o){
-  document.getElementById('ver').textContent='Versión actual: '+o.v+(o.fecha?' ('+o.fecha+')':'')+'.';enLinea=o.archivo;liga();
-  // el QR de las fichas impresas trae ?clave=: abre ese predio en línea
-  if(/[?&]clave=[A-Za-z0-9]+/.test(location.search))location.replace(o.archivo+location.search);}).catch(function(){});
+/* El QR de las fichas impresas trae ?clave= y el ícono de la pantalla de inicio abre con ?app=1 (o en modo app):
+   en esos casos solo se muestra la pantalla de espera y se salta a la versión vigente de la herramienta. */
+(function(){
+  var q = location.search, app = /[?&]app=1(&|$)/.test(q);
+  var solo = false; try { solo = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches; } catch (e) {}
+  var clave = /[?&]clave=[A-Za-z0-9]+/.test(q);
+  if (!clave && !app && !solo) return;
+  document.documentElement.className += ' espera' + (clave ? ' ficha' : '');
+  var resto = clave ? q : q.replace(/[?&]app=1/, '').replace(/^&/, '?');
+  function va(){
+    fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function(r){ return r.json(); }).then(function(o){
+      if (o && /^app-v\d+\.html$/.test(o.archivo)) location.replace(o.archivo + resto); else throw 0;
+    }).catch(function(){ var b = document.getElementById('esp-b'); if (b) b.hidden = false; });
+  }
+  window.ccReintenta = va; va();
+  setTimeout(function(){ var b = document.getElementById('esp-b'); if (b) b.hidden = false; }, 6000);
+})();
+</script>
+<style>
+/* Mismo sistema visual que el inicio de Consulta Catastral (v181): ciudad de fondo, renglones del mosaico, avisos verde y naranja */
+:root{
+ --bg:#f8fafc;--card:#ffffff;--ink:#1e293b;--mute:#64748b;--line:#e2e8f0;
+ --teal:#0f766e;--teal-l:#99f6e4;--teal-s:#f0fdfa;--teal-t:#134e4a;--on-teal:#ffffff;
+ --or:#c2410c;--or-l:#fed7aa;--or-s:#fff7ed;--or-t:#7c2d12;
+ --chip-ok:#e6f6f3;--chip-ok-t:#0f766e;--chip:#f1f5f9;--chip-t:#475569;--chev:#94a3b8;
+ --sombra:0 8px 24px rgba(15,23,42,.08);
+ --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+ --ease-out:cubic-bezier(.23,1,.32,1);
+ color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+ --bg:#101214;--card:#17191c;--ink:#e6e8eb;--mute:#a1a8b0;--line:#2a2d31;
+ --teal:#2dd4bf;--teal-l:#1d5a52;--teal-s:#0f2523;--teal-t:#a7f3d0;--on-teal:#0b1b19;
+ --or:#fb923c;--or-l:#5a3418;--or-s:#2a1a10;--or-t:#fed7aa;
+ --chip-ok:#123532;--chip-ok-t:#5eead4;--chip:#24272b;--chip-t:#a1a8b0;--chev:#6b7280;
+ --sombra:0 8px 24px rgba(0,0,0,.35);color-scheme:dark}}
+*{box-sizing:border-box}
+::selection{background:var(--teal-l);color:var(--ink)}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);-webkit-tap-highlight-color:transparent}
+a{color:var(--teal);text-underline-offset:2px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+#ci-fondo{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.78;
+ -webkit-mask-image:radial-gradient(ellipse 62% 58% at 50% 36%,rgba(0,0,0,.18) 0,rgba(0,0,0,.45) 55%,#000 100%);mask-image:radial-gradient(ellipse 62% 58% at 50% 36%,rgba(0,0,0,.18) 0,rgba(0,0,0,.45) 55%,#000 100%)}
+.w{position:relative;z-index:1;max-width:640px;margin:0 auto;padding-top:max(44px,env(safe-area-inset-top));padding-bottom:max(40px,env(safe-area-inset-bottom));padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));display:flex;flex-direction:column;gap:12px}
+.glow{text-shadow:0 0 14px var(--bg),0 0 4px var(--bg)}
+.k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--or);font-weight:700;text-align:center}
+h1{font-size:26px;line-height:1.2;margin:-6px 0 0;text-align:center;letter-spacing:-.01em;text-wrap:balance}
+.lead{font-size:14.5px;color:var(--mute);text-align:center;margin:0 auto;max-width:46ch}
+h2.sec{font-size:21px;line-height:1.25;margin:16px 0 0;text-align:center;letter-spacing:-.01em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--sombra)}
+.card h2{font-size:16.5px;line-height:1.3;margin:0 0 4px}
+.cab{display:flex;gap:12px;align-items:center;margin-bottom:8px}.cab h2{margin:0}
+.card p{font-size:14px;color:var(--mute);margin:0}
+.wa{border-color:var(--teal-l)}
+.ic{width:38px;height:38px;border-radius:10px;background:var(--teal-s);border:1px solid var(--teal-l);display:grid;place-items:center;color:var(--teal);flex:none}
+svg.i{width:20px;height:20px;flex:none}
+.bt{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;margin-top:12px;padding:0 16px;border-radius:12px;font:600 15px/1.2 var(--sans);text-decoration:none;text-align:center;background:var(--teal);color:var(--on-teal);border:1px solid var(--teal);cursor:pointer;width:100%;transition:transform 160ms var(--ease-out)}
+.bt.sec{background:var(--card);color:var(--teal)}
+.bt:active,.r:active,.dl:active{transform:scale(.97)}
+.ver{text-align:center;margin-top:10px}
+.est{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;border-radius:99px;padding:2px 9px;white-space:nowrap;line-height:1.5;background:var(--chip);color:var(--chip-t)}
+.est::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.est.ok{background:var(--chip-ok);color:var(--chip-ok-t)}
+/* selector de equipo */
+.seg{position:relative;display:grid;grid-template-columns:repeat(3,1fr);background:var(--chip);border-radius:12px;padding:3px;margin:10px 0 14px}
+.seg .pill{position:absolute;top:3px;bottom:3px;left:3px;width:calc((100% - 6px)/3);border-radius:9px;background:var(--card);box-shadow:0 1px 3px rgba(15,23,42,.16);transition:transform 220ms var(--ease-out)}
+.seg button{position:relative;z-index:1;border:0;background:none;font:600 14px/1 var(--sans);color:var(--mute);min-height:42px;border-radius:9px;cursor:pointer;padding:0 4px}
+.seg button[aria-selected="true"]{color:var(--ink)}
+.pasos{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:p}
+.pasos li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font-size:14.5px;counter-increment:p}
+.pasos li::before{content:counter(p);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;color:var(--teal);background:var(--teal-s);border:1px solid var(--teal-l)}
+.kb{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:var(--bg);border-radius:7px;padding:0 7px;font-weight:600;font-size:13.5px;white-space:nowrap;vertical-align:1px}
+.kb svg{width:14px;height:14px}
+.nota{font-size:13px;color:var(--mute);margin:12px 0 0}
+/* renglones del mosaico */
+.rs{display:grid;gap:10px}
+.fila{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:stretch}
+.r{display:grid;grid-template-columns:52px minmax(0,1fr) 14px;column-gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;min-height:76px;box-shadow:var(--sombra);color:inherit;text-decoration:none;transition:transform 160ms var(--ease-out),border-color 160ms ease}
+.r svg.lg{width:52px;height:52px;display:block}
+.r b{display:block;font-size:15.5px;line-height:1.25}
+.r small{display:block;color:var(--mute);font-size:12.5px;line-height:1.45;margin:2px 0 6px}
+.r small b{display:inline;font-size:inherit;color:#5b2a86}
+@media (prefers-color-scheme:dark){.r small b{color:#c4a5e8}}
+.r::after{content:"";width:8px;height:8px;border:solid var(--chev);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.dl{width:52px;border-radius:16px;text-decoration:none;display:grid;place-items:center;color:var(--teal);border:1px solid var(--line);background:var(--card);box-shadow:var(--sombra);transition:transform 160ms var(--ease-out)}
+html.ios .dl{display:none}
+html.ios .fila{grid-template-columns:minmax(0,1fr)}
+@media (hover:hover) and (pointer:fine){.r:hover,.dl:hover{border-color:var(--teal-l)}}
+.cmsg{border:1px dashed var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;font-size:14px;margin:12px 0 0;word-break:break-word}
+.qr{display:flex;gap:14px;align-items:center;margin-top:14px}
+.qr img{width:104px;height:104px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:6px;flex:none}
+.qr p{font-size:13.5px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dos .bt{margin-top:12px}
+#ok-copia{font-size:13px;color:var(--teal);text-align:center;margin:6px 0 0}
+#ok-copia:empty{display:none}
+/* preguntas */
+details{border-top:1px solid var(--line)}
+details:first-of-type{border-top:0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:48px;font-weight:600;font-size:15px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:8px;height:8px;border:solid var(--chev);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);transition:transform 200ms var(--ease-out);flex:none}
+details[open] summary::after{transform:rotate(225deg)}
+details p{padding:0 0 14px}
+.gr,.or{border-radius:12px;padding:12px 14px;font-size:13.5px}
+.gr{background:var(--teal-s);border:1px solid var(--teal-l);color:var(--teal-t)}
+.or{background:var(--or-s);border:1px solid var(--or-l);color:var(--or-t)}
+.pie{font-size:12px;color:var(--mute);text-align:center;margin:4px 0 0}
+/* (el texto «Descargar» solo se ve en computadora) */
+.dl span{display:none}
+/* computadora: las cinco en fila, como el mosaico */
+@media (min-width:1100px){
+ .w{max-width:1180px}
+ .w>*{width:100%;max-width:640px;margin-left:auto;margin-right:auto}
+ .w>.rs{max-width:none;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+ .fila{grid-template-columns:minmax(0,1fr);grid-template-rows:1fr auto}
+ .r{grid-template-columns:1fr;justify-items:center;align-content:start;text-align:center;padding:22px 16px 16px;border-radius:18px}
+ .r svg.lg{width:80px;height:80px;margin-bottom:10px}
+ .r::after{display:none}
+ .dl{width:auto;min-height:44px;display:flex;align-items:center;justify-content:center;gap:6px;font:600 13.5px/1 var(--sans);border-radius:12px}
+ .dl span{display:inline}
+}
+/* pantalla de espera */
+#esp{display:none}
+html.espera .w,html.espera #ci-fondo{display:none}
+html.espera #esp{display:flex;position:relative;z-index:1;min-height:100vh;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px}
+#esp svg.lg{width:72px;height:72px}
+#esp h1{margin:6px 0 0;font-size:22px}
+#esp .st{font-size:14px;color:var(--mute);margin:12px 0 12px}
+#esp .k{margin-top:18px}
+html:not(.ficha) .solo-ficha{display:none}html.ficha .no-ficha{display:none}
+.bar{width:210px;height:5px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar>div{height:5px;width:38%;background:var(--or);border-radius:9px;animation:ccb 1.5s ease-in-out infinite}
+@keyframes ccb{0%{transform:translateX(-100%)}100%{transform:translateX(270%)}}
+#esp-b{max-width:240px;margin-top:28px}
+@media (prefers-reduced-motion:reduce){.bar>div{animation:none;width:60%}.seg .pill,.bt,.r,.dl,summary::after{transition:none}}
+[hidden]{display:none!important}
+</style></head><body>
+
+<div id="esp" role="status">
+ <svg class="lg" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f766e"></rect><g class="art" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity=".92"><rect pathLength="1" x="9" y="9" width="46" height="46" rx="3"></rect><path pathLength="1" d="M32 9v46M9 32h46"></path><path pathLength="1" d="M20.5 9v23M43.5 32v23"></path></g><g fill="#fff" fill-opacity="0"><rect class="lote" x="32" y="9" width="23" height="23"></rect><rect class="lote" x="32" y="32" width="11.5" height="23"></rect><rect class="lote" x="43.5" y="32" width="11.5" height="23"></rect><rect class="lote" x="9" y="32" width="23" height="23"></rect></g><g class="lupa"><g class="lens"><circle cx="27" cy="27" r="11.5" fill="#0f766e" stroke="#fff" stroke-width="4.2"></circle><rect x="22.5" y="21.5" width="9" height="11" fill="#ea580c"></rect><path d="M22.5 27h9" stroke="#0f766e" stroke-width="1.6"></path></g><path d="M35.5 35.5l12 12" stroke="#fff" stroke-width="6.5" stroke-linecap="round"></path></g></svg>
+ <div class="k">Consulta Catastral</div>
+ <h1><span class="solo-ficha">Abriendo la ficha del predio</span><span class="no-ficha">Abriendo la herramienta</span></h1>
+ <div class="st">Buscando la versión más reciente…</div>
+ <div class="bar"><div></div></div>
+ <button class="bt sec" id="esp-b" type="button" hidden onclick="ccReintenta()">Intentar de nuevo</button>
+</div>
+
+<main class="w">
+ <div class="k glow">Guadalajara · Herramientas</div>
+ <h1 class="glow">Consulta Catastral</h1>
+ <p class="lead glow">Herramientas gratuitas para saber qué se puede construir en un predio de Guadalajara.</p>
+
+ <section class="card wa" aria-labelledby="t-wa">
+  <div class="cab"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 10h6M9 13.5h4"/></svg></span><h2 id="t-wa">¿Te la mandaron por WhatsApp y no abre?</h2></div>
+  <p>Es normal, sobre todo en iPhone: WhatsApp solo muestra una vista previa y ahí no funcionan los botones. Desde aquí la abres directo, sin instalar nada.</p>
+  <a class="bt" data-abre="consulta" href="consulta-catastral.html">Abrir Consulta Catastral</a>
+  <div class="ver"><span class="est ok" id="ver-cc">Versión más reciente</span></div>
+ </section>
+
+ <section class="card" aria-labelledby="t-como">
+  <h2 id="t-como">¿Cómo la abro?</h2>
+  <div class="seg" role="tablist" aria-label="Tipo de equipo">
+   <span class="pill" id="pill" aria-hidden="true"></span>
+   <button type="button" role="tab" id="eq-0" aria-controls="pa-0" aria-selected="true">iPhone</button>
+   <button type="button" role="tab" id="eq-1" aria-controls="pa-1" aria-selected="false" tabindex="-1">Android</button>
+   <button type="button" role="tab" id="eq-2" aria-controls="pa-2" aria-selected="false" tabindex="-1">Computadora</button>
+  </div>
+  <div role="tabpanel" id="pa-0" aria-labelledby="eq-0">
+   <ol class="pasos">
+    <li><span>Abre esta página en <b>Safari</b>. Si estás en WhatsApp, toca el enlace y elige «Abrir en Safari».</span></li>
+    <li><span>Toca <span class="kb"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M5 12v8h14v-8"/></svg>Compartir</span> y elige <span class="kb">Agregar a pantalla de inicio</span>.</span></li>
+    <li><span>Desde ese ícono entras directo a la herramienta, siempre en su versión más reciente.</span></li>
+   </ol>
+   <a class="bt" data-abre="consulta" href="consulta-catastral.html">Abrir en línea</a>
+  </div>
+  <div role="tabpanel" id="pa-1" aria-labelledby="eq-1" hidden>
+   <ol class="pasos">
+    <li><span>Abre esta página en <b>Chrome</b>. Si estás en WhatsApp, toca el enlace y elige «Abrir en Chrome».</span></li>
+    <li><span>Toca el menú <span class="kb"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span> y elige <span class="kb">Agregar a la pantalla principal</span>.</span></li>
+    <li><span>Desde ese ícono entras directo a la herramienta, siempre en su versión más reciente.</span></li>
+   </ol>
+   <a class="bt" data-abre="consulta" href="consulta-catastral.html">Abrir en línea</a>
+  </div>
+  <div role="tabpanel" id="pa-2" aria-labelledby="eq-2" hidden>
+   <ol class="pasos">
+    <li><span>Descarga el archivo y déjalo en tu Escritorio.</span></li>
+    <li><span>Ábrelo con <b>Chrome</b> o <b>Edge</b>.</span></li>
+    <li><span>La primera vez carga la herramienta; después se actualiza sola y abre aunque este sitio no responda.</span></li>
+   </ol>
+   <div class="dos">
+    <a class="bt" href="consulta-catastral.html" download><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Descargar</a>
+    <a class="bt sec" data-abre="consulta" href="consulta-catastral.html">Usar en línea</a>
+   </div>
+  </div>
+ </section>
+
+ <h2 class="sec glow">Todas las herramientas</h2>
+ <div class="rs" id="herr">
+  <div class="fila"><a class="r" data-abre="consulta" href="consulta-catastral.html"><svg class="lg" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f766e"></rect><g class="art" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity=".92"><rect pathLength="1" x="9" y="9" width="46" height="46" rx="3"></rect><path pathLength="1" d="M32 9v46M9 32h46"></path><path pathLength="1" d="M20.5 9v23M43.5 32v23"></path></g><g fill="#fff" fill-opacity="0"><rect class="lote" x="32" y="9" width="23" height="23"></rect><rect class="lote" x="32" y="32" width="11.5" height="23"></rect><rect class="lote" x="43.5" y="32" width="11.5" height="23"></rect><rect class="lote" x="9" y="32" width="23" height="23"></rect></g><g class="lupa"><g class="lens"><circle cx="27" cy="27" r="11.5" fill="#0f766e" stroke="#fff" stroke-width="4.2"></circle><rect x="22.5" y="21.5" width="9" height="11" fill="#ea580c"></rect><path d="M22.5 27h9" stroke="#0f766e" stroke-width="1.6"></path></g><path d="M35.5 35.5l12 12" stroke="#fff" stroke-width="6.5" stroke-linecap="round"></path></g></svg><div><b>Consulta Catastral</b><small>Datos del predio, normas, restricciones, croquis y exportación a DXF.</small><span class="est ok" id="est-consulta">v181 · se actualiza sola</span></div></a><a class="dl" data-dl="consulta" data-nom="Consulta Catastral" href="consulta-catastral.html" download aria-label="Descargar Consulta Catastral"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Descargar</span></a></div>
+  <div class="fila"><a class="r" data-abre="normativa" href="normativa-v14.html"><svg class="lg" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1e3a8a"></rect><g class="art" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity=".92"><path pathLength="1" d="M9 14h17c3 0 6 2 6 5v33c0-2-3-4-6-4H9z"></path><path pathLength="1" d="M55 14H38c-3 0-6 2-6 5v33c0-2 3-4 6-4h17z"></path><g><path class="renglon" pathLength="1" d="M38 22h11"></path><path class="renglon" pathLength="1" d="M38 28h11"></path><path class="renglon" pathLength="1" d="M38 34h8"></path></g></g><g class="lupa"><g class="lens"><circle cx="27" cy="27" r="11.5" fill="#1e3a8a" stroke="#fff" stroke-width="4.2"></circle><text x="27" y="33.5" font-family="Georgia,serif" font-weight="700" font-size="17" fill="#ea580c" text-anchor="middle">§</text></g><path d="M35.5 35.5l12 12" stroke="#fff" stroke-width="6.5" stroke-linecap="round"></path></g></svg><div><b>Consulta Normativa</b><small>Los reglamentos explicados en sencillo, con el texto oficial.</small><span class="est" id="est-normativa">v14</span></div></a><a class="dl" data-dl="normativa" data-nom="Consulta Normativa" href="normativa-v14.html" download aria-label="Descargar Consulta Normativa"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Descargar</span></a></div>
+  <div class="fila"><a class="r" data-abre="tarifaria" href="tarifaria-v6.html"><svg class="lg" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#5b2a86"></rect><g class="art" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity=".92"><rect pathLength="1" x="9" y="9" width="46" height="46" rx="3"></rect><path pathLength="1" d="M9 42h29M38 9v46"></path><g><ellipse class="moneda" cx="46.5" cy="17" rx="5.5" ry="2"></ellipse><ellipse class="moneda" cx="46.5" cy="26" rx="5.5" ry="2"></ellipse><ellipse class="moneda" cx="46.5" cy="35" rx="5.5" ry="2"></ellipse></g></g><g class="lupa"><g class="lens"><circle cx="27" cy="27" r="11.5" fill="#5b2a86" stroke="#fff" stroke-width="4.2"></circle><path d="M31.2 22.4c-.9-1.5-2.4-2.3-4.3-2.3-2.4 0-4.1 1.3-4.1 3.1 0 4.5 8.6 2.5 8.6 7.4 0 2-1.8 3.5-4.4 3.5-2 0-3.6-.8-4.6-2.4" fill="none" stroke="#ea580c" stroke-width="2.3" stroke-linecap="round"></path><path d="M27 18.6v1.8M27 34.1v1.8" stroke="#ea580c" stroke-width="2.3" stroke-linecap="round"></path></g><path d="M35.5 35.5l12 12" stroke="#fff" stroke-width="6.5" stroke-linecap="round"></path></g></svg><div><b>Consulta Tarifaria</b><small><b>Precálculo preliminar</b> de lo que pagarías por tu licencia de construcción. No es orden de pago.</small><span class="est" id="est-tarifaria">v6</span></div></a><a class="dl" data-dl="tarifaria" data-nom="Consulta Tarifaria" href="tarifaria-v6.html" download aria-label="Descargar Consulta Tarifaria"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Descargar</span></a></div>
+  <div class="fila"><a class="r" data-abre="solapa" href="solapa-v6.html"><svg class="lg" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#334155"></rect><g class="art" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity=".92"><rect pathLength="1" x="9" y="9" width="46" height="46" rx="3"></rect><path pathLength="1" d="M9 42h46M40 9v46"></path><path pathLength="1" d="M40 20h15M40 31h15M47 42v13"></path></g><g fill="#fff" fill-opacity="0"><rect class="celda" x="40" y="9" width="15" height="11"></rect><rect class="celda" x="40" y="20" width="15" height="11"></rect><rect class="celda" x="40" y="31" width="15" height="11"></rect><rect class="celda" x="9" y="42" width="38" height="13"></rect><rect class="celda" x="47" y="42" width="8" height="13"></rect></g><g class="lupa"><g class="lens"><circle cx="27" cy="27" r="11.5" fill="#334155" stroke="#fff" stroke-width="4.2"></circle><path class="chispa" d="M27 19.8l1.9 5.3 5.3 1.9-5.3 1.9-1.9 5.3-1.9-5.3-5.3-1.9 5.3-1.9z" fill="#ea580c"></path></g><path d="M35.5 35.5l12 12" stroke="#fff" stroke-width="6.5" stroke-linecap="round"></path></g></svg><div><b>Solapa Automática</b><small>Tu solapa con coeficientes, croquis y datos al día, lista para el model y el layout de tus planos.</small><span class="est" id="est-solapa">v6</span></div></a><a class="dl" data-dl="solapa" data-nom="Solapa Automática" href="solapa-v6.html" download aria-label="Descargar Solapa Automática"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Descargar</span></a></div>
+  <div class="fila"><a class="r" data-abre="solicitud" href="solicitud-v4.html"><svg class="lg" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f5c63"></rect><g class="art" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity=".92"><rect pathLength="1" x="13" y="8" width="38" height="48" rx="3"></rect><path class="rg" pathLength="1" d="M28 18h16"></path><path class="rg" pathLength="1" d="M28 27h16"></path><path class="rg" pathLength="1" d="M28 36h10"></path><path class="rg" pathLength="1" d="M20 46h24"></path><path class="rg" pathLength="1" d="M20 18h4M20 27h4M20 36h4"></path></g><circle cx="22" cy="18" r="2.2" fill="#fff"></circle><g class="sello"><circle cx="41" cy="40" r="11.5" fill="#0f5c63" stroke="#fff" stroke-width="4.2"></circle><path class="chispa" d="M41 32.8l1.9 5.3 5.3 1.9-5.3 1.9-1.9 5.3-1.9-5.3-5.3-1.9 5.3-1.9z" fill="#ea580c"></path></g></svg><div><b>Solicitud Multitrámite</b><small>La solicitud multitrámite original para llenarla a mano en pantalla y descargarla como PDF rellenable.</small><span class="est" id="est-solicitud">v4</span></div></a><a class="dl" data-dl="solicitud" data-nom="Solicitud Multitrámite" href="solicitud-v4.html" download aria-label="Descargar Solicitud Multitrámite"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Descargar</span></a></div>
+ </div>
+ <p class="pie glow" id="pie-herr">Toca una herramienta para abrirla en línea.<span class="no-ios"> Con <svg viewBox="0 0 24 24" width="15" height="15" style="vertical-align:-3px" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> la descargas.</span></p>
+
+ <section class="card" aria-labelledby="t-comp">
+  <h2 id="t-comp">¿La quieres compartir?</h2>
+  <p>Manda el enlace en lugar del archivo: así abre en cualquier celular, también en iPhone.</p>
+  <div class="cmsg" id="msg">Consulta Catastral, herramienta gratuita y no oficial para consultar predios de Guadalajara: https://consultacatastral.github.io/consulta/</div>
+  <div class="dos" id="b-comp">
+   <button class="bt" type="button" id="b-copia"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>Copiar mensaje</button>
+   <button class="bt sec" type="button" id="b-share" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M5 12v8h14v-8"/></svg>Compartir</button>
+  </div>
+  <p id="ok-copia" role="status"></p>
+  <div class="qr"><img src="qr-consulta-catastral.png" alt="Código QR que lleva a esta página" width="104" height="104"><p>Este código lleva a esta página. Sirve para carteles, tarjetas o el sello de tus planos.</p></div>
+ </section>
+
+ <section class="card" aria-labelledby="t-faq">
+  <h2 id="t-faq" style="margin-bottom:6px">Preguntas frecuentes</h2>
+  <details><summary>¿Por qué no abre desde WhatsApp?</summary><p>WhatsApp muestra el archivo como vista previa y ahí no funcionan los botones ni los mapas. Ábrela en línea desde esta página o, en computadora, guarda el archivo y ábrelo con Chrome o Edge.</p></details>
+  <details><summary>¿Cuesta algo?</summary><p>No. Es gratuita y siempre lo será: no tiene pago único, ni suscripción mensual, ni versión premium.</p></details>
+  <details><summary>¿Es una página oficial?</summary><p>No. Es un proyecto independiente, sin relación con el Ayuntamiento de Guadalajara ni con ninguna dependencia. Usa datos de fuentes públicas y sus resultados son informativos.</p></details>
+  <details><summary>¿Se actualiza sola?</summary><p>Sí. En línea siempre abre la versión más reciente. El archivo de Consulta Catastral para computadora también se actualiza solo. Las otras herramientas, si las descargas, son el archivo de esa versión; vuelve aquí por la nueva cuando la necesites.</p></details>
+  <details><summary>¿Qué pasa con mis datos?</summary><p>La herramienta no recaba datos personales. Esta página no usa cookies, estadísticas ni rastreo; al abrirla solo se consulta cuál es la versión más reciente.</p></details>
+ </section>
+
+ <div class="gr"><b>Es gratuita y siempre lo será.</b> No tiene pago único, ni suscripción mensual, ni versión premium. Si pagaste por ella o por una versión parecida, te cobraron algo que es gratis.</div>
+ <div class="or"><b>No es oficial.</b> Es un proyecto independiente, sin relación con el Ayuntamiento de Guadalajara ni con ninguna dependencia. Sus resultados son informativos, no vinculantes y no sustituyen dictámenes, certificados ni licencias. Los datos vienen de fuentes públicas.</div>
+ <p class="pie glow">Sin cookies, estadísticas ni rastreo · gratuita · no oficial</p>
+</main>
+
+<script>
+(function(){
+'use strict';
+if (/(^| )espera( |$)/.test(document.documentElement.className)) return;
+var $ = function(s){ return document.querySelector(s); };
+var u = navigator.userAgent || '';
+var ios = /iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && 'ontouchend' in document);
+var android = /Android/i.test(u);
+if (ios) { document.documentElement.className += ' ios'; $('.no-ios').hidden = true; }
+
+/* selector de equipo */
+var tabs = [0, 1, 2].map(function(k){ return document.getElementById('eq-' + k); });
+function elige(k, foco){
+  tabs.forEach(function(t, j){
+    var si = j === k; t.setAttribute('aria-selected', si ? 'true' : 'false'); t.tabIndex = si ? 0 : -1;
+    document.getElementById('pa-' + j).hidden = !si;
+  });
+  $('#pill').style.transform = 'translateX(' + (k * 100) + '%)';
+  if (foco) tabs[k].focus();
+}
+tabs.forEach(function(t, k){
+  t.addEventListener('click', function(){ elige(k); });
+  t.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); elige((k + (e.key === 'ArrowRight' ? 1 : 2)) % 3, true); }
+  });
+});
+var pill = $('#pill'); pill.style.transition = 'none'; elige(ios ? 0 : android ? 1 : 2); pill.offsetWidth; pill.style.transition = '';
+
+/* fecha dd/mm/aa */
+function fecha(f){ var m = /^(\d{4})-(\d\d)-(\d\d)/.exec(f || ''); return m ? m[3] + '/' + m[2] + '/' + m[1].slice(2) : ''; }
+function liga(id, archivo, v, f){
+  document.querySelectorAll('[data-abre="' + id + '"]').forEach(function(a){ a.href = archivo; });
+  var e = document.querySelector('[data-dl="' + id + '"]');
+  if (e && id !== 'consulta') { e.href = archivo; e.setAttribute('aria-label', 'Descargar ' + e.dataset.nom + ' ' + v); }
+  var est = document.getElementById('est-' + id);
+  if (est) est.textContent = id === 'consulta' ? v + ' · se actualiza sola' : v + (f ? ' · ' + f : '');
+}
+function json(u){ return fetch(u + '?t=' + Date.now(), { cache: 'no-store' }).then(function(r){ if (!r.ok) throw 0; return r.json(); }); }
+json('version.json').then(function(o){
+  if (!/^app-v\d+\.html$/.test(o.archivo || '')) return;
+  liga('consulta', o.archivo, o.v, fecha(o.fecha));
+  $('#ver-cc').textContent = o.v + ' · ' + fecha(o.fecha);
+}).catch(function(){});
+json('herramientas.json').then(function(o){
+  var h = (o && o.herr) || {};
+  Object.keys(h).forEach(function(id){ var t = h[id]; if (/^[a-z]+-v\d+\.html$/.test(t.archivo || '')) liga(id, t.archivo, t.v, fecha(t.fecha)); });
+}).catch(function(){});
+
+/* compartir */
+var base = location.protocol === 'file:' ? 'https://consultacatastral.github.io/consulta/' : location.origin + location.pathname.replace(/index\.html$/, '');
+var texto = 'Consulta Catastral, herramienta gratuita y no oficial para consultar predios de Guadalajara: ' + base;
+$('#msg').textContent = texto;
+function avisa(t){ var p = $('#ok-copia'); p.textContent = t; clearTimeout(avisa.t); avisa.t = setTimeout(function(){ p.textContent = ''; }, 3000); }
+$('#b-copia').addEventListener('click', function(){
+  var hecho = function(){ avisa('Mensaje copiado. Pégalo en WhatsApp o donde quieras.'); };
+  var manual = function(){ var r = document.createRange(); r.selectNodeContents($('#msg')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); avisa('Mensaje seleccionado: cópialo con tu teclado o menú.'); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto).then(hecho, manual); else manual();
+});
+if (navigator.share && (ios || android)) {
+  var bs = $('#b-share'); bs.hidden = false;
+  bs.addEventListener('click', function(){ navigator.share({ title: 'Consulta Catastral', text: 'Consulta Catastral, herramienta gratuita y no oficial para consultar predios de Guadalajara', url: base }).catch(function(){}); });
+} else $('#b-comp').style.gridTemplateColumns = '1fr';
+
+/* fondo: la ciudad del inicio de v181 */
+var QUIETO = false; try { QUIETO = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+var MQ = matchMedia('(prefers-color-scheme: dark)');
+var F = { cv:null, raf:0, on:false };
+function fondoOn(){ try { return localStorage.getItem('cc181-fondo') !== '0'; } catch (e) { return true; } }
+function rnd(seed){ var s = seed >>> 0; return function(){ s = (s + 0x6D2B79F5) >>> 0; var t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+function oscuro(){ return MQ.matches; }
+function paleta(){
+  return oscuro()
+   ? { piso:'#1f262e', calle:'#2a323c', raya:'#6b6142', banq:'#343d47', manz:'#1b2128', lote:'#2f3842', parque:'#1f3a2a', sendero:'#29473a', arbol:'#2f6a45', arbolC:'#3b7d53', bus:'#4a3326', cebra:'#4b5563', parada:'#64748b',
+       autos:['#64748b','#9f5f5f','#5b7fae','#a88b3c','#4f8f78','#8b6aa8','#94a3b8'], camion:'#c46a32', ventana:'#cbd5e1', gente:['#94a3b8','#c08a6a','#7c9bb8','#b49a5a'] }
+   : { piso:'#e7ebef', calle:'#d8dee6', raya:'#f4ecd2', banq:'#f1f2ef', manz:'#f6f4ee', lote:'#ddd8cb', parque:'#d4ead3', sendero:'#e8f3e4', arbol:'#a9d6ae', arbolC:'#86c18f', bus:'#efdccd', cebra:'#f8fafc', parada:'#94a3b8',
+       autos:['#94a3b8','#f0a3a3','#93b8ee','#f2cf72','#9fdcc0','#c4b0e6','#cbd5e1'], camion:'#f29a5c', ventana:'#ffffff', gente:['#64748b','#d4906c','#6b8fb3','#b49a5a'] };
+}
+var S = 26, SA = 46, B = 8, BW = 196, BH = 138;
+function arma(){
+  var cv = F.cv, w = Math.max(320, window.innerWidth), h = Math.max(320, window.innerHeight), dpr = Math.min(window.devicePixelRatio || 1, 2);
+  cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+  var nx = Math.ceil(w / (BW + S)) + 1, ny = Math.ceil(h / (BH + S)) + 1;
+  /* calles a lo largo de cada eje: [inicio, ancho]; una avenida horizontal con carriles de camión */
+  var xs = [], ys = [], x = -40, y = -50, av = Math.min(2, ny - 1);
+  for (var i = 0; i < nx; i++) { xs.push([x, S]); x += S + BW; }
+  for (var j = 0; j < ny; j++) { var a = j === av ? SA : S; ys.push([y, a, j === av]); y += a + BH; }
+  var W = x + 40, H = y + 50; /* mundo en bucle: un poco más grande que la pantalla */
+  var R = rnd(181), P = paleta();
+  var base = document.createElement('canvas'); base.width = Math.round(W * dpr); base.height = Math.round(H * dpr);
+  var g = base.getContext('2d'); g.scale(dpr, dpr);
+  g.fillStyle = P.calle; g.fillRect(0, 0, W, H);
+  var arboles = [], paradas = [];
+  /* manzanas: banqueta, lotes o parque */
+  for (i = 0; i < xs.length; i++) for (j = 0; j < ys.length; j++) {
+    var bx = xs[i][0] + xs[i][1], by = ys[j][0] + ys[j][1], bw = BW, bh = BH;
+    if (bx > W || by > H) continue;
+    g.fillStyle = P.banq; g.fillRect(bx, by, bw, bh);
+    var ix = bx + B, iy = by + B, iw = bw - 2 * B, ih = bh - 2 * B, parque = R() < 0.2;
+    if (parque) {
+      g.fillStyle = P.parque; g.fillRect(ix, iy, iw, ih);
+      g.strokeStyle = P.sendero; g.lineWidth = 5; g.beginPath(); g.moveTo(ix, iy); g.lineTo(ix + iw, iy + ih); g.moveTo(ix + iw, iy); g.lineTo(ix, iy + ih); g.stroke();
+      g.beginPath(); g.arc(ix + iw / 2, iy + ih / 2, 14, 0, 7); g.fillStyle = P.sendero; g.fill();
+      g.beginPath(); g.arc(ix + iw / 2, iy + ih / 2, 6, 0, 7); g.fillStyle = P.arbolC; g.globalAlpha = .5; g.fill(); g.globalAlpha = 1;
+      for (var k = 0; k < 16; k++) { var tx = ix + 10 + R() * (iw - 20), ty = iy + 10 + R() * (ih - 20); if (Math.abs((tx - ix) / iw - (ty - iy) / ih) < .08 || Math.abs((tx - ix) / iw + (ty - iy) / ih - 1) < .08) continue; arboles.push([tx, ty, 5 + R() * 4]); }
+    } else {
+      g.fillStyle = P.manz; g.fillRect(ix, iy, iw, ih);
+      g.strokeStyle = P.lote; g.lineWidth = 1; g.strokeRect(ix + .5, iy + .5, iw - 1, ih - 1);
+      var n = 4 + Math.floor(R() * 4), mid = iy + ih * (0.42 + R() * 0.16);
+      g.beginPath(); g.moveTo(ix, mid); g.lineTo(ix + iw, mid);
+      for (k = 1; k < n; k++) { var lx = ix + iw * k / n + (R() - .5) * 8; g.moveTo(lx, iy); g.lineTo(lx, mid); }
+      var n2 = 3 + Math.floor(R() * 4); for (k = 1; k < n2; k++) { lx = ix + iw * k / n2 + (R() - .5) * 8; g.moveTo(lx, mid); g.lineTo(lx, iy + ih); }
+      g.stroke();
+    }
+    /* árboles de banqueta */
+    if (R() < 0.7) for (var q = bx + 14; q < bx + bw - 10; q += 26 + R() * 10) { arboles.push([q, by + B / 2, 3.4 + R() * 1.2]); arboles.push([q + 6, by + bh - B / 2, 3.4 + R() * 1.2]); }
+    if (ys[j + 1] && ys[j + 1][2] && i % 2 === 0) paradas.push([bx + bw * 0.55, by + bh - B / 2, -1]);
+    if (ys[j][2] && i % 2 === 1) paradas.push([bx + bw * 0.35, by + B / 2, 1]);
+  }
+  /* rayas, carriles de camión y cebras */
+  g.setLineDash([9, 9]); g.strokeStyle = P.raya; g.lineWidth = 1.4;
+  ys.forEach(function(c){ if (c[2]) return; g.beginPath(); g.moveTo(0, c[0] + c[1] / 2); g.lineTo(W, c[0] + c[1] / 2); g.stroke(); });
+  xs.forEach(function(c){ g.beginPath(); g.moveTo(c[0] + c[1] / 2, 0); g.lineTo(c[0] + c[1] / 2, H); g.stroke(); });
+  g.setLineDash([]);
+  ys.forEach(function(c){ if (!c[2]) return; g.fillStyle = P.bus; g.fillRect(0, c[0] + 12, W, c[1] - 24); g.strokeStyle = P.raya; g.lineWidth = 1.6; g.beginPath(); g.moveTo(0, c[0] + c[1] / 2); g.lineTo(W, c[0] + c[1] / 2); g.stroke(); });
+  g.fillStyle = P.cebra;
+  xs.forEach(function(cx){ ys.forEach(function(cy){
+    for (var s = 3; s < cy[1] - 2; s += 5) { g.fillRect(cx[0] - 7, cy[0] + s, 5, 2.6); g.fillRect(cx[0] + cx[1] + 2, cy[0] + s, 5, 2.6); }
+    for (s = 3; s < cx[1] - 2; s += 5) { g.fillRect(cx[0] + s, cy[0] - 7, 2.6, 5); g.fillRect(cx[0] + s, cy[0] + cy[1] + 2, 2.6, 5); }
+  }); });
+  /* paradas del camión */
+  paradas.forEach(function(p){ g.fillStyle = P.parada; g.globalAlpha = .7; g.fillRect(p[0] - 9, p[1] - 2.5, 18, 5); g.globalAlpha = 1; });
+  arboles.forEach(function(a){ g.beginPath(); g.arc(a[0], a[1], a[2], 0, 7); g.fillStyle = P.arbol; g.fill(); g.beginPath(); g.arc(a[0] - a[2] * .25, a[1] - a[2] * .25, a[2] * .45, 0, 7); g.fillStyle = P.arbolC; g.fill(); });
+  /* vehículos */
+  var V = [], lanes = [];
+  ys.forEach(function(c){
+    if (c[2]) { lanes.push({ ax:'h', at:c[0] + 6, dir:-1, kind:'auto' }); lanes.push({ ax:'h', at:c[0] + c[1] - 6, dir:1, kind:'auto' });
+      lanes.push({ ax:'h', at:c[0] + 17.5, dir:-1, kind:'bus' }); lanes.push({ ax:'h', at:c[0] + c[1] - 17.5, dir:1, kind:'bus' }); }
+    else { lanes.push({ ax:'h', at:c[0] + 6.5, dir:-1, kind:'auto' }); lanes.push({ ax:'h', at:c[0] + c[1] - 6.5, dir:1, kind:'auto' }); }
+  });
+  xs.forEach(function(c, i){ if (i % 2) { lanes.push({ ax:'v', at:c[0] + 6.5, dir:1, kind:'auto' }); lanes.push({ ax:'v', at:c[0] + c[1] - 6.5, dir:-1, kind:'auto' }); } });
+  lanes.forEach(function(L){
+    var len = L.ax === 'h' ? W : H, n = L.kind === 'bus' ? Math.max(1, Math.round(len / 520)) : Math.max(2, Math.round(len / 170));
+    for (var k = 0; k < n; k++) {
+      var bus = L.kind === 'bus';
+      V.push({ L:L, pos:(k + R() * .5) * len / n, v:0, vmax: bus ? 26 + R() * 4 : 30 + R() * 18, len: bus ? 34 : 15 + R() * 3, wid: bus ? 10 : 8, col: bus ? P.camion : P.autos[Math.floor(R() * P.autos.length)], bus:bus, espera:0, ult:-1 });
+    }
+  });
+  /* gente en las banquetas */
+  var G = [];
+  ys.forEach(function(c){ for (var k = 0; k < Math.round(W / 90); k++) G.push({ y: (R() < .5 ? c[0] - B / 2 : c[0] + c[1] + B / 2) + (R() - .5) * 3, x: R() * W, v: (R() < .5 ? -1 : 1) * (7 + R() * 8), col: P.gente[Math.floor(R() * P.gente.length)] }); });
+  F.m = { w:w, h:h, W:W, H:H, dpr:dpr, xs:xs, ys:ys, base:base, V:V, G:G, P:P, paradas:paradas, ox:(W - w) / 2, oy:(H - h) / 2 };
+  F.t0 = performance.now(); F.tl = F.t0;
+}
+function mod(a, n){ return ((a % n) + n) % n; }
+function semaforo(t){ var c = mod(t, 9); return c < 3.8 ? 'h' : c < 4.5 ? '-' : c < 8.3 ? 'v' : '-'; }
+function siguiente(front, dir, calles, L){
+  /* distancia a la siguiente línea de alto; null si el frente ya está dentro del cruce */
+  var best = Infinity;
+  for (var i = 0; i < calles.length; i++) {
+    var a = calles[i][0], b = a + calles[i][1];
+    if (mod(front - a, L) < calles[i][1]) return null;
+    var d = dir > 0 ? mod(a - front, L) : mod(front - b, L);
+    if (d < best) best = d;
+  }
+  return best;
+}
+function paso(dt, t){
+  var m = F.m, luz = semaforo(t);
+  m.V.forEach(function(c){
+    var L = c.L, len = L.ax === 'h' ? m.W : m.H, dir = L.dir, front = c.pos + dir * c.len / 2;
+    var adv = c.vmax * dt;
+    if (c.espera > 0) { c.espera -= dt; adv = 0; }
+    /* alto en el semáforo */
+    var cruce = L.ax === 'h' ? m.xs : m.ys, d = siguiente(front, dir, cruce, len);
+    if (d != null && luz !== L.ax && d < 40) adv = Math.min(adv, Math.max(0, d - 3));
+    /* distancia con el de adelante */
+    m.V.forEach(function(o){ if (o === c || o.L !== L) return; var gap = mod((o.pos - c.pos) * dir, len) - (o.len + c.len) / 2 - 7; if (gap >= 0 && gap < 60) adv = Math.min(adv, gap); });
+    /* parada del camión */
+    if (c.bus && adv > 0) m.paradas.forEach(function(p, k){ if (p[2] !== dir || c.ult === k) return; var dd = mod((p[0] - c.pos) * dir, len); if (dd < adv + .5) { adv = dd; c.espera = 1.8; c.ult = k; } });
+    c.pos = mod(c.pos + dir * Math.max(0, adv), len);
+  });
+  m.G.forEach(function(p){ p.x = mod(p.x + p.v * dt, m.W); });
+}
+function dibuja(rev){
+  var m = F.m, g = F.cv.getContext('2d'), P = m.P;
+  g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, F.cv.width, F.cv.height);
+  g.save();
+  if (rev < 1) { g.beginPath(); g.arc(F.cv.width / 2, F.cv.height * .36, Math.hypot(F.cv.width, F.cv.height) * rev, 0, 7); g.clip(); }
+  g.drawImage(m.base, -m.ox * m.dpr, -m.oy * m.dpr);
+  g.setTransform(m.dpr, 0, 0, m.dpr, -m.ox * m.dpr, -m.oy * m.dpr);
+  if (rev > .55) {
+    g.globalAlpha = Math.min(1, (rev - .55) / .45);
+    m.G.forEach(function(p){ g.beginPath(); g.arc(p.x, p.y, 1.7, 0, 7); g.fillStyle = p.col; g.fill(); });
+    m.V.forEach(function(c){
+      var L = c.L, x = L.ax === 'h' ? c.pos : L.at, y = L.ax === 'h' ? L.at : c.pos;
+      g.save(); g.translate(x, y); if (L.ax === 'v') g.rotate(Math.PI / 2); if (L.dir < 0) g.rotate(Math.PI);
+      var l = c.len, w = c.wid;
+      g.fillStyle = 'rgba(15,23,42,.10)'; rr(g, -l / 2 + 1, -w / 2 + 1.5, l, w, 2.5); g.fill();
+      g.fillStyle = c.col; rr(g, -l / 2, -w / 2, l, w, c.bus ? 2.5 : 3); g.fill();
+      g.fillStyle = P.ventana; g.globalAlpha *= .75;
+      if (c.bus) { for (var s = -l / 2 + 4; s < l / 2 - 5; s += 5) g.fillRect(s, -w / 2 + 1.6, 3.2, w - 3.2); }
+      else { g.fillRect(l / 2 - 6, -w / 2 + 1.3, 2.6, w - 2.6); g.fillRect(-l / 2 + 2.4, -w / 2 + 1.6, 1.8, w - 3.2); }
+      g.globalAlpha = Math.min(1, (rev - .55) / .45);
+      g.restore();
+    });
+  }
+  g.restore();
+}
+function rr(g, x, y, w, h, r){ g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+function ciclo(now){
+  F.raf = 0; if (!F.on) return;
+  if (document.hidden) { F.on = false; return; }
+  var dt = Math.min(.1, (now - F.tl) / 1000);
+  if (dt >= 1 / 40) { F.tl = now; var t = (now - F.t0) / 1000, rev = Math.min(1, t / 1.6); rev = 1 - Math.pow(1 - rev, 3); if (t > .9) paso(dt, t); dibuja(rev); }
+  F.raf = requestAnimationFrame(ciclo);
+}
+function fondo(el){
+  if (!F.cv) { F.cv = document.createElement('canvas'); F.cv.id = 'ci-fondo'; F.cv.setAttribute('aria-hidden', 'true'); }
+  if (F.cv.parentNode !== el) el.insertBefore(F.cv, el.firstChild);
+  if (!F.m || F.m.w !== Math.max(320, innerWidth) || F.m.h !== Math.max(320, innerHeight) || F.osc !== oscuro()) { F.osc = oscuro(); arma(); }
+  if (QUIETO || !fondoOn()) { F.on = false; if (F.raf) cancelAnimationFrame(F.raf); F.raf = 0; paso(0, 0); dibuja(1); return; }
+  if (!F.on) { F.on = true; F.t0 = F.tl = performance.now(); if (!F.raf) F.raf = requestAnimationFrame(ciclo); }
+}
+function fondoPara(){ F.on = false; if (F.raf) cancelAnimationFrame(F.raf); F.raf = 0; }
+
+fondo(document.body);
+var tr = 0;
+addEventListener('resize', function(){ clearTimeout(tr); tr = setTimeout(function(){ F.m = null; fondo(document.body); }, 200); });
+document.addEventListener('visibilitychange', function(){ if (!document.hidden) fondo(document.body); });
+if (MQ.addEventListener) MQ.addEventListener('change', function(){ F.m = null; fondo(document.body); });
+})();
 </script>
 </body></html>
