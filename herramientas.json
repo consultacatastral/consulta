@@ -3,15 +3,15 @@
  "herr": {
   "normativa": {
    "nom": "Consulta Normativa",
-   "v": "v13",
-   "seq": 14,
-   "fecha": "2026-11-28",
-   "archivo": "normativa-v13.html",
-   "tam": 1702386,
-   "sha256": "3660c6f27008e60b7721320398309348c50dc602d52eaf6bde3c576e021f4a4a",
+   "v": "v14",
+   "seq": 15,
+   "fecha": "2026-11-29",
+   "archivo": "normativa-v14.html",
+   "tam": 1676178,
+   "sha256": "97a7100cbb540b1a3a86c60f4a29b106f1d8bf953f0cf3eb6ff4efc349bb96b3",
    "notas": "",
    "llave": "p",
-   "firma": "kHDm/uO1+hd34jCIfL5P/BZOoRxwWIiaICRcB7h+sEy5EACeoTKNIXpMlJmkgn5+Yo6/Tx8ZdNlpJBDx1JP5hA=="
+   "firma": "wRTKi/ieXSZdsyjuDcAOH3Gjl5ewq8aPAH8gDIlqzlUHYi6ErD4Aq8dMFxGPMIdfQC7i/LFR3D7wTtiQsqioWQ=="
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
