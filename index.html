@@ -54,6 +54,8 @@ var u=navigator.userAgent||'',ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(
 if(ios){var a=document.getElementById('acciones');a.innerHTML='<a class="b p usar" href="#">📱 Usar la herramienta</a><p class="m" style="margin:4px 0 0">En iPhone se usa en línea desde Safari. Para tenerla como app: botón compartir → «Agregar a inicio».</p>';}
 function liga(){document.querySelectorAll('.usar').forEach(function(x){x.href=enLinea;});}liga();
 fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(o){
-  document.getElementById('ver').textContent='Versión actual: '+o.v+(o.fecha?' ('+o.fecha+')':'')+'.';enLinea=o.archivo;liga();}).catch(function(){});
+  document.getElementById('ver').textContent='Versión actual: '+o.v+(o.fecha?' ('+o.fecha+')':'')+'.';enLinea=o.archivo;liga();
+  // el QR de las fichas impresas trae ?clave=: abre ese predio en línea
+  if(/[?&]clave=[A-Za-z0-9]+/.test(location.search))location.replace(o.archivo+location.search);}).catch(function(){});
 </script>
 </body></html>
