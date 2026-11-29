@@ -15,39 +15,39 @@
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
-   "v": "v5",
-   "seq": 4,
+   "v": "v6",
+   "seq": 5,
    "fecha": "2026-11-29",
-   "archivo": "tarifaria-v5.html",
-   "tam": 2449620,
-   "sha256": "d20d449ec6e3b40412c639a6019fc35117a9c6f6bb39c6a2ba656b8eb5768235",
+   "archivo": "tarifaria-v6.html",
+   "tam": 2520064,
+   "sha256": "a8bf272be095e8892f0a24f9e24f8ea3ea714087a8cbec7006c8328ea04c1090",
    "notas": "",
    "llave": "p",
-   "firma": "tqimf6wfMb1InCDS89xtQMWIgdkIFUaPWOMdEsMVGe95CSheCBbvmwFh6ciV/jOp4K6zNJHvn6Bpz9nIDLmw1g=="
+   "firma": "W1/gFtBcFQqgRKyrMrxq5YgMc8D41J83K6NKVQOlWXs3ZD98C9R4JIdDxtWkDc7JbJj0aYBRzvjG4yZe0Qotmg=="
   },
   "solapa": {
    "nom": "Solapa Automática",
-   "v": "v5",
-   "seq": 4,
+   "v": "v6",
+   "seq": 5,
    "fecha": "2026-11-29",
-   "archivo": "solapa-v5.html",
-   "tam": 2449305,
-   "sha256": "8d087ebc088d1f9cd31a694b03542e1fd4f53b39d24691df629b3e2c10498cee",
+   "archivo": "solapa-v6.html",
+   "tam": 2519673,
+   "sha256": "fde865eadd3cde3fa72b09c78f1db06616c7ed11cef30d5e5ab537c10e890d2b",
    "notas": "",
    "llave": "p",
-   "firma": "YKc6+k0ZNhjnTeklY0eOEZlXNmZgs/cmphX21gCjE7cU5ZUWCQ4BYKBcjR5fvUCFYZBLRhtTevrHCtJ3+x0sxw=="
+   "firma": "NGzI13in8QLkYDHCuhmPtIDWv7LP4guLSKSvddMRqt4GzpFAi7YqSTwL6BotLdnE6nIerynK+8SsSFQJK3XSAQ=="
   },
   "solicitud": {
    "nom": "Solicitud Multitrámite",
-   "v": "v0",
-   "seq": 0,
-   "fecha": "",
-   "archivo": "",
-   "tam": 0,
-   "sha256": "",
+   "v": "v4",
+   "seq": 1,
+   "fecha": "2026-11-29",
+   "archivo": "solicitud-v4.html",
+   "tam": 3663154,
+   "sha256": "9a0f8bd80b5ae49dfcbdac775a93c2380ff2616ff79f7b678420a6d5038faa54",
    "notas": "",
    "llave": "p",
-   "firma": ""
+   "firma": "lWdzXvMKCbPk5jongzr98bMy35tp7oVFn0TB8nrHehxte0TJGyiFKewLEmuuun0jE29zEb4gX7IztDrAAVuEPw=="
   }
  }
 }
