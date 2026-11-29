@@ -15,27 +15,27 @@
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
-   "v": "v3",
-   "seq": 3,
-   "fecha": "2026-11-28",
-   "archivo": "tarifaria-v3.html",
-   "tam": 2436768,
-   "sha256": "819015c1588f149517cb4b67d27aef3a864c0c6301bf9150bc9241cf3da00a29",
+   "v": "v5",
+   "seq": 4,
+   "fecha": "2026-11-29",
+   "archivo": "tarifaria-v5.html",
+   "tam": 2449620,
+   "sha256": "d20d449ec6e3b40412c639a6019fc35117a9c6f6bb39c6a2ba656b8eb5768235",
    "notas": "",
    "llave": "p",
-   "firma": "AQLwu96IamwH9Lv4qAqJlvDIBbTphjpPBL1beyvUwMfn0aKCVQcCF2YMorzGt+fM8dIlqQmqZqYAzoSWca79cA=="
+   "firma": "tqimf6wfMb1InCDS89xtQMWIgdkIFUaPWOMdEsMVGe95CSheCBbvmwFh6ciV/jOp4K6zNJHvn6Bpz9nIDLmw1g=="
   },
   "solapa": {
    "nom": "Solapa Automática",
-   "v": "v3",
-   "seq": 3,
-   "fecha": "2026-11-28",
-   "archivo": "solapa-v3.html",
-   "tam": 2436441,
-   "sha256": "f0922757c92655e5921e354e8994ba524822a4d3914f7b454145fedd03ad5605",
+   "v": "v5",
+   "seq": 4,
+   "fecha": "2026-11-29",
+   "archivo": "solapa-v5.html",
+   "tam": 2449305,
+   "sha256": "8d087ebc088d1f9cd31a694b03542e1fd4f53b39d24691df629b3e2c10498cee",
    "notas": "",
    "llave": "p",
-   "firma": "a3h6k3X7y3v3q30tq5kE2hi/UbO3dRy5wJa+VqVXac0hhExFJjy0d+DvpGS8ox9bRzLZTwtRi6fIVoIo8ys+/A=="
+   "firma": "YKc6+k0ZNhjnTeklY0eOEZlXNmZgs/cmphX21gCjE7cU5ZUWCQ4BYKBcjR5fvUCFYZBLRhtTevrHCtJ3+x0sxw=="
   }
  }
 }
