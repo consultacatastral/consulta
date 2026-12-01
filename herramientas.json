@@ -3,39 +3,39 @@
  "herr": {
   "normativa": {
    "nom": "Consulta Normativa",
-   "v": "v14",
-   "seq": 15,
-   "fecha": "2026-11-29",
-   "archivo": "normativa-v14.html",
-   "tam": 1676178,
-   "sha256": "97a7100cbb540b1a3a86c60f4a29b106f1d8bf953f0cf3eb6ff4efc349bb96b3",
+   "v": "v15",
+   "seq": 16,
+   "fecha": "2026-11-30",
+   "archivo": "normativa-v15.html",
+   "tam": 1696962,
+   "sha256": "41564dc5c951f0495f2ab2b82dc94d861cda474bcacd6ddccff90c5b2a02bf3b",
    "notas": "",
    "llave": "p",
-   "firma": "wRTKi/ieXSZdsyjuDcAOH3Gjl5ewq8aPAH8gDIlqzlUHYi6ErD4Aq8dMFxGPMIdfQC7i/LFR3D7wTtiQsqioWQ=="
+   "firma": "T36KldlcK7hDn3tyM7AffAZO0GZ7N18O+Mva90+S67edd0jWVp+xT8Po3NVA16S1+wkQizANjJwQmtPh5LOTuw=="
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
-   "v": "v6",
-   "seq": 5,
-   "fecha": "2026-11-29",
-   "archivo": "tarifaria-v6.html",
-   "tam": 2520064,
-   "sha256": "a8bf272be095e8892f0a24f9e24f8ea3ea714087a8cbec7006c8328ea04c1090",
+   "v": "v7",
+   "seq": 6,
+   "fecha": "2026-11-30",
+   "archivo": "tarifaria-v7.html",
+   "tam": 2546520,
+   "sha256": "341d567dfd1267cb5a7cd4c9ff991c3c2fc852d0742def5591856c865ad7c267",
    "notas": "",
    "llave": "p",
-   "firma": "W1/gFtBcFQqgRKyrMrxq5YgMc8D41J83K6NKVQOlWXs3ZD98C9R4JIdDxtWkDc7JbJj0aYBRzvjG4yZe0Qotmg=="
+   "firma": "XE/nkJSeLueQNq9uGA4XYn3BbJk87WlOknclPLi/LaI7fTjyZm8y5EWkIe6HiMLfaZHcjFUUYLIxPfK/G/qFMw=="
   },
   "solapa": {
    "nom": "Solapa Automática",
-   "v": "v6",
-   "seq": 5,
-   "fecha": "2026-11-29",
-   "archivo": "solapa-v6.html",
-   "tam": 2519673,
-   "sha256": "fde865eadd3cde3fa72b09c78f1db06616c7ed11cef30d5e5ab537c10e890d2b",
+   "v": "v7",
+   "seq": 6,
+   "fecha": "2026-11-30",
+   "archivo": "solapa-v7.html",
+   "tam": 2546129,
+   "sha256": "1a4fe8dcc5c80b78ade065b69a8d8b545f886ce889f0fcfcef62824e28fe0537",
    "notas": "",
    "llave": "p",
-   "firma": "NGzI13in8QLkYDHCuhmPtIDWv7LP4guLSKSvddMRqt4GzpFAi7YqSTwL6BotLdnE6nIerynK+8SsSFQJK3XSAQ=="
+   "firma": "JsxP10JZUamliuYN9/vV9j+1WbTXN692WqG4xlwG3wkWtNBWr7sY8EsXFKNQ446fBLdBPSGOkE1v09gm0ARfGQ=="
   },
   "solicitud": {
    "nom": "Solicitud Multitrámite",
