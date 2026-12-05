@@ -51,15 +51,15 @@
   },
   "cedula": {
    "nom": "Cédula de Proyecto",
-   "v": "v0",
-   "seq": 0,
-   "fecha": "",
-   "archivo": "",
-   "tam": 0,
-   "sha256": "",
+   "v": "v1",
+   "seq": 1,
+   "fecha": "2026-12-05",
+   "archivo": "cedula-v1.html",
+   "tam": 2576999,
+   "sha256": "5e0f3bda0224704fc46992049b9f5069ffae05fd29e1ad9cdcfac90aa88f7eba",
    "notas": "",
    "llave": "p",
-   "firma": ""
+   "firma": "9a5I03BWQw9NFBFUPySSmSh9xwvx5dQX8xyq8jRprJNjJEbqw5w/J8NFj7l3v7pg9SWnN/XTZyZFLwgyIDr3hQ=="
   }
  }
 }
