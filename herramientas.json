@@ -15,27 +15,27 @@
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
-   "v": "v9",
-   "seq": 8,
+   "v": "v10",
+   "seq": 9,
    "fecha": "2026-12-05",
-   "archivo": "tarifaria-v9.html",
-   "tam": 2563424,
-   "sha256": "4a8baceef4dddb556554007a6e130a8722ad0cbd91afecba5db87641004ba114",
+   "archivo": "tarifaria-v10.html",
+   "tam": 2564522,
+   "sha256": "b873c72229dd31995b96f58df43ece5dd09b1205ae25ed5d0f909c1ec5e013f9",
    "notas": "",
    "llave": "p",
-   "firma": "jfCsu0cOOP72zMD0U3onC1UqcFyaaBHmtv+hBw+h2LPWEGd8Nhyv6NHuYI5mJ7do74RbXephr+AfjgONisRLmg=="
+   "firma": "/paoQ6A4708gU3va4sJA+Zg6vaRXmJQxP76Ws222xar5CdZ+Jblzq+rZve2Y+P1n88qoKvuEf0CEyy7yfPrG5Q=="
   },
   "solapa": {
    "nom": "Solapa Automática",
-   "v": "v9",
-   "seq": 8,
+   "v": "v10",
+   "seq": 9,
    "fecha": "2026-12-05",
-   "archivo": "solapa-v9.html",
-   "tam": 2563029,
-   "sha256": "d138fcf11b132a4431c2fb9593df5681bbe82d18df04d1049fd7d44cd7720b61",
+   "archivo": "solapa-v10.html",
+   "tam": 2564131,
+   "sha256": "be61388b78966d4a73a5447aea27184dca9ddecb188d8586041bc916ed475464",
    "notas": "",
    "llave": "p",
-   "firma": "CDD3l3WNbkuDtNHyG/gdamobDob92LXZzkq4/o7sxqmHCiLg9y39Ygq0cXxC9cd2JzbAdQ50swLcPNQvA/G4yw=="
+   "firma": "aEz4nwjdd9vlScoU9wgAVcuabMuA4pZDOXTBtGEvEf4xKaXi5od3H7glaCzy7mFO5KVxgeHVUpsA/Wd9WZEf5g=="
   },
   "solicitud": {
    "nom": "Solicitud Multitrámite",
