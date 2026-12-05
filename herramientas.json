@@ -39,15 +39,15 @@
   },
   "solicitud": {
    "nom": "Solicitud Multitrámite",
-   "v": "v6",
-   "seq": 3,
+   "v": "v7",
+   "seq": 4,
    "fecha": "2026-12-05",
-   "archivo": "solicitud-v6.html",
-   "tam": 3761506,
-   "sha256": "d7eb93f2efd4049bd4450bf10e62e0e95812e48bbbf12affdd67a395c5c7a783",
+   "archivo": "solicitud-v7.html",
+   "tam": 3767114,
+   "sha256": "a375f0c4c7dfccfca2888d7ac6fb442d9b78bd54f96de1f9cd57a2c81f04acd6",
    "notas": "",
    "llave": "p",
-   "firma": "EqkXM0KTX37ULYLI45neovAcx3txWwmWgpxOqh/tVAubxUfGuZRBw68xWH77zl0tUfFul/bDFROhM8q4ADX8wQ=="
+   "firma": "rCCBBVJtoSOulaUFc45BjayC2eyirOQWV0edhUTI5PTPyK0YSY+zcsq+uvnWOcdTE2vdIppR4O3zrV34We/yqw=="
   }
  }
 }
