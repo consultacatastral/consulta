@@ -48,6 +48,18 @@
    "notas": "",
    "llave": "p",
    "firma": "rCCBBVJtoSOulaUFc45BjayC2eyirOQWV0edhUTI5PTPyK0YSY+zcsq+uvnWOcdTE2vdIppR4O3zrV34We/yqw=="
+  },
+  "cedula": {
+   "nom": "Cédula de Proyecto",
+   "v": "v0",
+   "seq": 0,
+   "fecha": "",
+   "archivo": "",
+   "tam": 0,
+   "sha256": "",
+   "notas": "",
+   "llave": "p",
+   "firma": ""
   }
  }
 }
