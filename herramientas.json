@@ -3,51 +3,51 @@
  "herr": {
   "normativa": {
    "nom": "Consulta Normativa",
-   "v": "v15",
-   "seq": 16,
-   "fecha": "2026-11-30",
-   "archivo": "normativa-v15.html",
-   "tam": 1696962,
-   "sha256": "41564dc5c951f0495f2ab2b82dc94d861cda474bcacd6ddccff90c5b2a02bf3b",
+   "v": "v16",
+   "seq": 17,
+   "fecha": "2026-12-05",
+   "archivo": "normativa-v16.html",
+   "tam": 1694546,
+   "sha256": "cb92cf7c216aa987d53df7416e1ef1b710b9e28fb29b3c0d2d0c2d1429272da0",
    "notas": "",
    "llave": "p",
-   "firma": "T36KldlcK7hDn3tyM7AffAZO0GZ7N18O+Mva90+S67edd0jWVp+xT8Po3NVA16S1+wkQizANjJwQmtPh5LOTuw=="
+   "firma": "2Jt+fApfD0PV2G9Ld9y0dj2Pl+3jpeUtQK74Vjtx+1z5OTHB6vhDyY/9mu197/cNyWLqx92M2BkQZfrrAe7/4A=="
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
-   "v": "v8",
-   "seq": 7,
-   "fecha": "2026-11-30",
-   "archivo": "tarifaria-v8.html",
-   "tam": 2561360,
-   "sha256": "d1e14767a78928c92cbc427e502f3e916f4806d9b35d755eabc0306e741fc560",
+   "v": "v9",
+   "seq": 8,
+   "fecha": "2026-12-05",
+   "archivo": "tarifaria-v9.html",
+   "tam": 2563424,
+   "sha256": "4a8baceef4dddb556554007a6e130a8722ad0cbd91afecba5db87641004ba114",
    "notas": "",
    "llave": "p",
-   "firma": "JAv2irDDvQOCIwlM4WrHDHMomMGdEGrFwzce5EAH8yaqApIG7ThNzOVs3f5WmFyCazMBmJu8vjX0qtWFbqvpwQ=="
+   "firma": "jfCsu0cOOP72zMD0U3onC1UqcFyaaBHmtv+hBw+h2LPWEGd8Nhyv6NHuYI5mJ7do74RbXephr+AfjgONisRLmg=="
   },
   "solapa": {
    "nom": "Solapa Automática",
-   "v": "v8",
-   "seq": 7,
-   "fecha": "2026-11-30",
-   "archivo": "solapa-v8.html",
-   "tam": 2560965,
-   "sha256": "0b705dc17d8e5bdf64637664779f01fab2244c513f721b8620609cc6bbdebf45",
+   "v": "v9",
+   "seq": 8,
+   "fecha": "2026-12-05",
+   "archivo": "solapa-v9.html",
+   "tam": 2563029,
+   "sha256": "d138fcf11b132a4431c2fb9593df5681bbe82d18df04d1049fd7d44cd7720b61",
    "notas": "",
    "llave": "p",
-   "firma": "KPPgNE01dC+mXPEL8VLOsF8+43TYx9XhrH7oBMn/QTGANyatIo122mTVCBHSEWNNw4vK8964UsKERDMhzet3Zg=="
+   "firma": "CDD3l3WNbkuDtNHyG/gdamobDob92LXZzkq4/o7sxqmHCiLg9y39Ygq0cXxC9cd2JzbAdQ50swLcPNQvA/G4yw=="
   },
   "solicitud": {
    "nom": "Solicitud Multitrámite",
-   "v": "v5",
-   "seq": 2,
-   "fecha": "2026-11-30",
-   "archivo": "solicitud-v5.html",
-   "tam": 3708738,
-   "sha256": "aa55a8eec4acf9550ee3210a987a9a32d2a17b08187379a889f7b10438f61f0a",
+   "v": "v6",
+   "seq": 3,
+   "fecha": "2026-12-05",
+   "archivo": "solicitud-v6.html",
+   "tam": 3761506,
+   "sha256": "d7eb93f2efd4049bd4450bf10e62e0e95812e48bbbf12affdd67a395c5c7a783",
    "notas": "",
    "llave": "p",
-   "firma": "w0i6x997RFuIiHNI+O5jjOCBGgsPcT040kPf+2mfTnmnQK1I7KQy68llrQ6IWFnTGYHq5lMZLRPwswgcmvEIfQ=="
+   "firma": "EqkXM0KTX37ULYLI45neovAcx3txWwmWgpxOqh/tVAubxUfGuZRBw68xWH77zl0tUfFul/bDFROhM8q4ADX8wQ=="
   }
  }
 }

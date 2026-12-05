@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v183",
- "seq": 183,
- "fecha": "2026-11-30",
- "archivo": "app-v183.html",
- "tam": 2516315,
- "sha256": "8f1078b12dd847e682920a36b02d263cfbbd7a64e08e4fdc7ff35da0c9072e30",
+ "v": "v184",
+ "seq": 184,
+ "fecha": "2026-12-05",
+ "archivo": "app-v184.html",
+ "tam": 2518399,
+ "sha256": "1fac4e47cf5256f89bbfeb9904eb22ac40ca9c61bb26e35ff33f900fe1617c10",
  "notas": "",
  "llave": "p",
- "firma": "yUxFbUnimdxcuVcBT6uOahN7IEcprMMuK2sioYiWTqO1mHiAhFTot4Sz9QnWHjyuweZyUg/cdrPDkHdZWWro3A=="
+ "firma": "J7EkeOsJGRrJCrn95t/lS27fDmRkKtQiO+QVjIuQKVXCZvxTH8fTfYDTSooh6TPlQX4T3rFu1zCIxjCL197UOQ=="
 }
