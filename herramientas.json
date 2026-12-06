@@ -51,15 +51,15 @@
   },
   "cedula": {
    "nom": "Cédula de Proyecto",
-   "v": "v2",
-   "seq": 2,
-   "fecha": "2026-12-05",
-   "archivo": "cedula-v2.html",
-   "tam": 2614367,
-   "sha256": "38a29d74d559b48b684a9bf1df65b9f2780e6e6518f6dce2b1b6d44091b0591d",
+   "v": "v3",
+   "seq": 3,
+   "fecha": "2026-12-06",
+   "archivo": "cedula-v3.html",
+   "tam": 2639599,
+   "sha256": "347668c1fcc1f58bbfc80575685b9eed06ab9bcc064bd07886fe3c09b9b6e454",
    "notas": "",
    "llave": "p",
-   "firma": "tO9NQeKo1dW8NyEPyC32Tyw8YYMPJqcT9Z/F+6Z2IKzEWtsmNbZz8UUTMPu4OQzIVCGjyHwwWsxEbR8RebE7Yg=="
+   "firma": "y3WjgRJS/xZetvpnzsnfXntCDcfjmt0sHqcgt7yg1f2hevPqbwL6QIPfA3To9peWclTaXpXhd+XQhgcpmwiX0g=="
   }
  }
 }
