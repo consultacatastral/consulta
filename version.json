@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v187",
- "seq": 187,
+ "v": "v188",
+ "seq": 188,
  "fecha": "2026-12-07",
- "archivo": "app-v187.html",
- "tam": 2505855,
- "sha256": "c4f302c3717ee70543c361500ccb465491367b3921068dda5a6cb034aaf5cb0d",
- "notas": "",
+ "archivo": "app-v188.html",
+ "tam": 2511099,
+ "sha256": "693afc41802242259cd42196fa442b7c7f2f78d5c3c7584437a15522228ffb9a",
+ "notas": "Los avisos de actualización ahora dicen qué cambió y salen una sola vez.\nPuedes cerrarlos con «Entendido» sin descargar nada.\nNuevo «¿Qué hay de nuevo?» al pie del inicio, con el historial de cambios.",
  "llave": "p",
- "firma": "HwT/hPrPOdlvWzrjlfQPS1v3wMLbP/6j+Puza75S/pyIKLYTJuTAOswEdfK4QkH4hUZlhNXBt4hzN5GT9s31IQ=="
+ "firma": "alR+FOLFVJBgK6kavEkdFPI5odsqIWgBmndvGcVmm4QBbh7O6oXw7hep83jozidHkR3fYsBLOg7gXOSJg1gDxQ=="
 }
