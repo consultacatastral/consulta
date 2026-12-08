@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v188",
- "seq": 188,
- "fecha": "2026-12-07",
- "archivo": "app-v188.html",
- "tam": 2511099,
- "sha256": "693afc41802242259cd42196fa442b7c7f2f78d5c3c7584437a15522228ffb9a",
- "notas": "Los avisos de actualización ahora dicen qué cambió y salen una sola vez.\nPuedes cerrarlos con «Entendido» sin descargar nada.\nNuevo «¿Qué hay de nuevo?» al pie del inicio, con el historial de cambios.",
+ "v": "v189",
+ "seq": 189,
+ "fecha": "2026-12-08",
+ "archivo": "app-v189.html",
+ "tam": 2512831,
+ "sha256": "7caed1edf86532ac05aec333cdb5eea685cbdc0fbf860660ac54dac76846bc80",
+ "notas": "Ya detecta cuando el predio está dentro de un perímetro de protección patrimonial.\nLa ficha y el predictamen muestran el perímetro A o B del Centro Histórico.\nRequisitos de licencia más completos: sótano, excavación, demolición y protección civil.",
  "llave": "p",
- "firma": "alR+FOLFVJBgK6kavEkdFPI5odsqIWgBmndvGcVmm4QBbh7O6oXw7hep83jozidHkR3fYsBLOg7gXOSJg1gDxQ=="
+ "firma": "+Kwn8fJMQ2yfNC2bISPLOO5lZtFH2l30OdcrMPTjfZVnkJtTcE+frVqRjjVGYP3anpuJzWJ6NU06NDgaBxeF6Q=="
 }

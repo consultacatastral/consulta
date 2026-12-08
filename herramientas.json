@@ -39,15 +39,15 @@
   },
   "solicitud": {
    "nom": "Solicitud Multitrámite",
-   "v": "v10",
-   "seq": 7,
-   "fecha": "2026-12-07",
-   "archivo": "solicitud-v10.html",
-   "tam": 3773760,
-   "sha256": "21acee888768222ce8b8152299cd58b12ff25258ab5ce632ea47c979da9280a4",
-   "notas": "Al escribir la clave catastral, el distrito y subdistrito ahora sí se llenan solos.\nEl valor patrimonial solo se marca si el predio está clasificado o en un perímetro de protección.\nSi el subdistrito no aparece en la lista de planes, se escribe con el nombre que da el catastro.",
+   "v": "v12",
+   "seq": 8,
+   "fecha": "2026-12-08",
+   "archivo": "solicitud-v12.html",
+   "tam": 3778456,
+   "sha256": "58539d002018a62983423a4055a6ce90fa751b8599071d2201457e4188577c9e",
+   "notas": "Distrito y subdistrito se llenan solos al escribir la clave catastral.\nSi el predio está en un polígono de protección, se marca el valor patrimonial.\nAlineamiento, número oficial, refrendo y cambio de director ya traen sus requisitos.\n«Borrar todo» ahora también limpia las respuestas del lateral y las casillas marcadas.",
    "llave": "p",
-   "firma": "5nql07CCyjO+LdwZTgfn5wv3HbmvB96rnn8qCP8Uo0icSaZKoVRmrgSdDHV0db3dlO8QaC6TIZ481N1laRvZXA=="
+   "firma": "CB0B8eG2tZ85WrlPZ/iIMA+OhmxNYMI13QgPQWNqSlM++7kg1Q12c46CPADxfdHOJ5qlPjpoEe/O5V5s52bMPg=="
   },
   "cedula": {
    "nom": "Cédula de Proyecto",
