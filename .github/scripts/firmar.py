@@ -91,6 +91,18 @@ def datos(archivo):
     return len(b), hashlib.sha256(b).hexdigest()
 
 
+def notas_de(hid, v):
+    """Notas de la versión desde novedades.json (texto para el aviso «Novedades»; no entra en lo firmado)."""
+    try:
+        L = json.load(open('novedades.json', encoding='utf8')).get(hid) or []
+    except (OSError, ValueError):
+        return ''
+    for e in L:
+        if isinstance(e, dict) and e.get('v') == v:
+            return '\n'.join(str(n).strip() for n in (e.get('notas') or []) if str(n).strip())
+    return ''
+
+
 def guarda(ruta, obj):
     with open(ruta, 'w', encoding='utf8') as f:
         json.dump(obj, f, ensure_ascii=False, indent=1)
@@ -119,7 +131,7 @@ def main():
                 falla('%s es más viejo que la versión publicada (seq %d).' % (archivo, v['seq']))
             p = llave()
             v.update({'v': 'v%d' % n, 'seq': n, 'fecha': hoy, 'archivo': archivo, 'tam': tam, 'sha256': sha,
-                      'notas': os.environ.get('NOTAS', '') or '', 'llave': llave_de(p)})
+                      'notas': notas_de('consulta', 'v%d' % n) or os.environ.get('NOTAS', '') or '', 'llave': llave_de(p)})
             v['firma'] = firma(p, '|'.join(map(str, ['consulta-catastral', v['seq'], v['v'], v['archivo'], v['sha256'], v['tam']])))
             guarda('version.json', v)
             cambios.append('app %s' % v['v'])
@@ -136,7 +148,7 @@ def main():
             continue
         p = llave()
         o.update({'v': 'v%d' % n, 'seq': o['seq'] + 1, 'fecha': hoy, 'archivo': archivo, 'tam': tam, 'sha256': sha,
-                  'notas': '', 'llave': llave_de(p)})
+                  'notas': notas_de(hid, 'v%d' % n), 'llave': llave_de(p)})
         o['firma'] = firma(p, '|'.join(map(str, ['consulta-catastral-herramienta', hid, o['seq'], o['v'], o['archivo'], o['sha256'], o['tam']])))
         cambios.append('%s %s' % (hid, o['v']))
     if any(c.split()[0] != 'app' for c in cambios):

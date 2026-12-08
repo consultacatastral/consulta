@@ -1,0 +1,41 @@
+{
+ "_leeme": "Notas de cada versión, para el aviso «Novedades» del inicio y para el historial «¿Qué hay de nuevo?». Solo texto: no se firma y no decide nada de la descarga. seq = el de version.json (consulta) o herramientas.json (las demás). Al publicar, agregar la entrada nueva arriba con el seq que tendrá al firmarse (consulta: el número de la versión; herramientas: el seq vigente + 1). firmar.py copia estas notas a version.json y herramientas.json. Máximo 10 por herramienta; de 1 a 4 renglones de menos de 90 caracteres.",
+ "consulta": [
+  {"seq": 188, "v": "v188", "fecha": "2026-12-08", "notas": ["Los avisos de actualización ahora dicen qué cambió y salen una sola vez.", "Puedes cerrarlos con «Entendido» sin descargar nada.", "Nuevo «¿Qué hay de nuevo?» al pie del inicio, con el historial de cambios."]},
+  {"seq": 187, "v": "v187", "fecha": "2026-12-08", "notas": ["Ya encuentra las calles con comillas en el nombre, como Alberto «Dumbo» López.", "Las consultas guardadas hace más de 30 días se vuelven a pedir al servidor.", "«Imprimir ficha» puede imprimir solo los requisitos de licencia."]},
+  {"seq": 186, "v": "v186", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva: «Elegir predio» e «Ir a…» con el mismo predio.", "En celular, los botones principales quedan abajo, al alcance del pulgar."]},
+  {"seq": 185, "v": "v185", "fecha": "2026-12-05", "notas": ["Nueva herramienta en el inicio: Cédula de Proyecto.", "Franja «Guía y ejemplo» con la guía en sencillo y ejemplos en PDF y DXF."]},
+  {"seq": 184, "v": "v184", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26.", "Google Maps abre con un marcador en el predio.", "El cuadro de construcción del DXF usa los mismos linderos que las cotas."]}
+ ],
+ "normativa": [
+  {"seq": 20, "v": "v19", "fecha": "2026-12-06", "notas": ["Los esquemas ahora se mueven y muestran cómo se mide cada restricción.", "Videos cortos dentro de los artículos de la guía de planos."]},
+  {"seq": 19, "v": "v18", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva, igual en todas las herramientas."]},
+  {"seq": 18, "v": "v17", "fecha": "2026-12-05", "notas": ["Explicación en sencillo para cada artículo del RGI, RGDU, planes parciales y Movilidad."]},
+  {"seq": 17, "v": "v16", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26.", "Cada artículo reformado lleva a su página del PDF del reglamento."]}
+ ],
+ "tarifaria": [
+  {"seq": 11, "v": "v12", "fecha": "2026-12-08", "notas": ["Ya encuentra las calles con comillas en el nombre.", "Las consultas guardadas hace más de 30 días se vuelven a pedir al servidor."]},
+  {"seq": 10, "v": "v11", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva, igual en todas las herramientas.", "Se abre en modo claro para leer mejor las tablas."]},
+  {"seq": 9, "v": "v10", "fecha": "2026-12-05", "notas": ["El modo express ya incluye todos los cobros del detallado."]},
+  {"seq": 8, "v": "v9", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26."]}
+ ],
+ "solapa": [
+  {"seq": 11, "v": "v12", "fecha": "2026-12-08", "notas": ["Recibe los datos que llenaste en la Solicitud Multitrámite.", "Ya encuentra las calles con comillas en el nombre."]},
+  {"seq": 10, "v": "v11", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva, igual en todas las herramientas."]},
+  {"seq": 9, "v": "v10", "fecha": "2026-12-05", "notas": ["El modo express ya incluye todos los cobros del detallado."]},
+  {"seq": 8, "v": "v9", "fecha": "2026-12-05", "notas": ["Correcciones de la solapa: tema, letreros del croquis y datos."]}
+ ],
+ "solicitud": [
+  {"seq": 7, "v": "v10", "fecha": "2026-12-08", "notas": ["Al escribir la clave catastral, el distrito y subdistrito ahora sí se llenan solos.", "El valor patrimonial solo se marca si el predio está clasificado o en un perímetro de protección.", "Si el subdistrito no aparece en la lista de planes, se escribe con el nombre que da el catastro."]},
+  {"seq": 6, "v": "v9", "fecha": "2026-12-08", "notas": ["Requisitos de licencia con la misma tarjeta de Consulta Catastral.", "«Datos frecuentes» arriba, con varios directores y promotores.", "Botón «Pasar a la Solapa».", "Avisa si el distrito y subdistrito no coinciden con la clave."]},
+  {"seq": 5, "v": "v8", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva, igual en todas las herramientas."]},
+  {"seq": 4, "v": "v7", "fecha": "2026-12-05", "notas": ["Atajos de llenado junto a cada campo y ejemplos en gris.", "Distrito y subdistrito con su número, como vienen en el plan parcial."]},
+  {"seq": 3, "v": "v6", "fecha": "2026-12-05", "notas": ["Formato de solicitud 2026.", "Fecha, servicios y domicilio de notificaciones se llenan solos."]}
+ ],
+ "cedula": [
+  {"seq": 4, "v": "v4", "fecha": "2026-12-08", "notas": ["Ya encuentra las calles con comillas en el nombre."]},
+  {"seq": 3, "v": "v3", "fecha": "2026-12-06", "notas": ["Guía en sencillo con videos de cómo dibujar cada lámina."]},
+  {"seq": 2, "v": "v2", "fecha": "2026-12-05", "notas": ["Gráficas de COS, CUS y área ajardinada, y planta con el desplante.", "Lee los polígonos de tu DXF y lleva los datos a Tarifaria y Solapa.", "Escenarios lado a lado y guardar o abrir tu cédula."]},
+  {"seq": 1, "v": "v1", "fecha": "2026-12-05", "notas": ["Primera versión, con asistente y la guía en sencillo."]}
+ ]
+}
