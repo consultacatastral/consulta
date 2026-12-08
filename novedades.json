@@ -1,6 +1,7 @@
 {
  "_leeme": "Notas de cada versión, para el aviso «Novedades» del inicio y para el historial «¿Qué hay de nuevo?». Solo texto: no se firma y no decide nada de la descarga. seq = el de version.json (consulta) o herramientas.json (las demás). Al publicar, agregar la entrada nueva arriba con el seq que tendrá al firmarse (consulta: el número de la versión; herramientas: el seq vigente + 1). firmar.py copia estas notas a version.json y herramientas.json. Máximo 10 por herramienta; de 1 a 4 renglones de menos de 90 caracteres.",
  "consulta": [
+  {"seq": 189, "v": "v189", "fecha": "2026-12-08", "notas": ["Ya detecta cuando el predio está dentro de un perímetro de protección patrimonial.", "La ficha y el predictamen muestran el perímetro A o B del Centro Histórico.", "Requisitos de licencia más completos: sótano, excavación, demolición y protección civil."]},
   {"seq": 188, "v": "v188", "fecha": "2026-12-08", "notas": ["Los avisos de actualización ahora dicen qué cambió y salen una sola vez.", "Puedes cerrarlos con «Entendido» sin descargar nada.", "Nuevo «¿Qué hay de nuevo?» al pie del inicio, con el historial de cambios."]},
   {"seq": 187, "v": "v187", "fecha": "2026-12-08", "notas": ["Ya encuentra las calles con comillas en el nombre, como Alberto «Dumbo» López.", "Las consultas guardadas hace más de 30 días se vuelven a pedir al servidor.", "«Imprimir ficha» puede imprimir solo los requisitos de licencia."]},
   {"seq": 186, "v": "v186", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva: «Elegir predio» e «Ir a…» con el mismo predio.", "En celular, los botones principales quedan abajo, al alcance del pulgar."]},
@@ -26,6 +27,7 @@
   {"seq": 8, "v": "v9", "fecha": "2026-12-05", "notas": ["Correcciones de la solapa: tema, letreros del croquis y datos."]}
  ],
  "solicitud": [
+  {"seq": 8, "v": "v12", "fecha": "2026-12-08", "notas": ["Distrito y subdistrito se llenan solos al escribir la clave catastral.", "Si el predio está en un polígono de protección, se marca el valor patrimonial.", "Alineamiento, número oficial, refrendo y cambio de director ya traen sus requisitos.", "«Borrar todo» ahora también limpia las respuestas del lateral y las casillas marcadas."]},
   {"seq": 7, "v": "v10", "fecha": "2026-12-08", "notas": ["Al escribir la clave catastral, el distrito y subdistrito ahora sí se llenan solos.", "El valor patrimonial solo se marca si el predio está clasificado o en un perímetro de protección.", "Si el subdistrito no aparece en la lista de planes, se escribe con el nombre que da el catastro."]},
   {"seq": 6, "v": "v9", "fecha": "2026-12-08", "notas": ["Requisitos de licencia con la misma tarjeta de Consulta Catastral.", "«Datos frecuentes» arriba, con varios directores y promotores.", "Botón «Pasar a la Solapa».", "Avisa si el distrito y subdistrito no coinciden con la clave."]},
   {"seq": 5, "v": "v8", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva, igual en todas las herramientas."]},
