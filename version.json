@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v190",
- "seq": 190,
+ "v": "v191",
+ "seq": 191,
  "fecha": "2026-12-14",
- "archivo": "app-v190.html",
- "tam": 2530571,
- "sha256": "7f47d57136f887fe17350cdb137908c8026f8a3c4abe55b1922f73ff68d55690",
- "notas": "Avisa si el predio está en una colonia de origen ejidal: colonia, número y ejido.\nEs un dato informativo: confírmalo en la escritura del predio.\nAlta tensión y vía férrea: aviso a 50 m de la banqueta de enfrente, con la distancia.\nYa detecta bien alta tensión, vía férrea, ríos y escurrimientos del geoserver.",
+ "archivo": "app-v191.html",
+ "tam": 2533399,
+ "sha256": "3a7888a1c071eeee65408c72bebba873ca347bf42563e1e4929e82a121e11f8f",
+ "notas": "Alta tensión y vía férrea solo si están a 50 m o menos del frente del predio.\nLa envolvente normativa ahora se explica con un croquis en corte.\nLos requisitos de la licencia se consultan en Solicitud Multitrámite.\nEl croquis ya no lleva el achurado de la zona ejidal.",
  "llave": "p",
- "firma": "Avqw7LzgQfVrFoyzMP40Stnu3aijASbSqeBtmhePUzSplG5oFQpWuHJkZtjyHdzCQB9dwkL3CYPOsC0pgz3RKA=="
+ "firma": "tM10ATLDN8qgxUQLvqjo4RZUKndesjKIYaFJVwxDEX12cqFsGAOIrXO4XNp57V/FhbD/PXbciCTBU/BneB8yzQ=="
 }
