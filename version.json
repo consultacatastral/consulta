@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v191",
- "seq": 191,
- "fecha": "2026-12-14",
- "archivo": "app-v191.html",
- "tam": 2533399,
- "sha256": "3a7888a1c071eeee65408c72bebba873ca347bf42563e1e4929e82a121e11f8f",
- "notas": "Alta tensión y vía férrea solo si están a 50 m o menos del frente del predio.\nLa envolvente normativa ahora se explica con un croquis en corte.\nLos requisitos de la licencia se consultan en Solicitud Multitrámite.\nEl croquis ya no lleva el achurado de la zona ejidal.",
+ "v": "v192",
+ "seq": 192,
+ "fecha": "2026-12-15",
+ "archivo": "app-v192.html",
+ "tam": 2618999,
+ "sha256": "ee2d097b8e2b76c2d6f449c3374459242e4d12d85af2ad8740b5db8eb199435e",
+ "notas": "Ahora también consulta predios de Zapopan: por clave, domicilio o tocando el mapa.\nZapopan: normas del Plan Parcial 2023, cajones, C.U.S. MAX, giros y pre-dictamen.\nZapopan: croquis y DXF con entorno, riesgos cercanos y ligas a sus Normas Generales.\nEl distintivo GDL o ZPN cambia solo según el predio; el mapa abre en zonificación.",
  "llave": "p",
- "firma": "tM10ATLDN8qgxUQLvqjo4RZUKndesjKIYaFJVwxDEX12cqFsGAOIrXO4XNp57V/FhbD/PXbciCTBU/BneB8yzQ=="
+ "firma": "dXsnHrVwPmul/TO6WFZvD8+c+RyNehnDkkJQKe5b+Vhsqq6wZvGG7BWPIPZeeQKCQvuips4lMXtludBRqPN2xg=="
 }
