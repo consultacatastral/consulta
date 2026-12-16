@@ -1,6 +1,7 @@
 {
  "_leeme": "Notas de cada versión, para el aviso «Novedades» del inicio y para el historial «¿Qué hay de nuevo?». Solo texto: no se firma y no decide nada de la descarga. seq = el de version.json (consulta) o herramientas.json (las demás). Al publicar, agregar la entrada nueva arriba con el seq que tendrá al firmarse (consulta: el número de la versión; herramientas: el seq vigente + 1). firmar.py copia estas notas a version.json y herramientas.json. Máximo 10 por herramienta; de 1 a 4 renglones de menos de 90 caracteres.",
  "consulta": [
+  {"seq": 192, "v": "v192", "fecha": "2026-12-15", "notas": ["Ahora también consulta predios de Zapopan: por clave, domicilio o tocando el mapa.", "Zapopan: normas del Plan Parcial 2023, cajones, C.U.S. MAX, giros y pre-dictamen.", "Zapopan: croquis y DXF con entorno, riesgos cercanos y ligas a sus Normas Generales.", "El distintivo GDL o ZPN cambia solo según el predio; el mapa abre en zonificación."]},
   {"seq": 191, "v": "v191", "fecha": "2026-12-14", "notas": ["Alta tensión y vía férrea solo si están a 50 m o menos del frente del predio.", "La envolvente normativa ahora se explica con un croquis en corte.", "Los requisitos de la licencia se consultan en Solicitud Multitrámite.", "El croquis ya no lleva el achurado de la zona ejidal."]},
   {"seq": 190, "v": "v190", "fecha": "2026-12-14", "notas": ["Avisa si el predio está en una colonia de origen ejidal: colonia, número y ejido.", "Es un dato informativo: confírmalo en la escritura del predio.", "Alta tensión y vía férrea: aviso a 50 m de la banqueta de enfrente, con la distancia.", "Ya detecta bien alta tensión, vía férrea, ríos y escurrimientos del geoserver."]},
   {"seq": 189, "v": "v189", "fecha": "2026-12-08", "notas": ["Ya detecta cuando el predio está dentro de un perímetro de protección patrimonial.", "La ficha y el predictamen muestran el perímetro A o B del Centro Histórico.", "Requisitos de licencia más completos: sótano, excavación, demolición y protección civil."]},
@@ -11,6 +12,7 @@
   {"seq": 184, "v": "v184", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26.", "Google Maps abre con un marcador en el predio.", "El cuadro de construcción del DXF usa los mismos linderos que las cotas."]}
  ],
  "normativa": [
+  {"seq": 21, "v": "v20", "fecha": "2026-12-15", "notas": ["Nuevo selector GDL / ZPN: ahora también reglamentos de Zapopan.", "Zapopan: Normas Generales de los planes parciales, Construcción, Urbanización y más.", "119 artículos de Zapopan explicados en sencillo."]},
   {"seq": 20, "v": "v19", "fecha": "2026-12-06", "notas": ["Los esquemas ahora se mueven y muestran cómo se mide cada restricción.", "Videos cortos dentro de los artículos de la guía de planos."]},
   {"seq": 19, "v": "v18", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva, igual en todas las herramientas."]},
   {"seq": 18, "v": "v17", "fecha": "2026-12-05", "notas": ["Explicación en sencillo para cada artículo del RGI, RGDU, planes parciales y Movilidad."]},
