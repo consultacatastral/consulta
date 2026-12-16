@@ -3,15 +3,15 @@
  "herr": {
   "normativa": {
    "nom": "Consulta Normativa",
-   "v": "v20",
-   "seq": 21,
+   "v": "v21",
+   "seq": 22,
    "fecha": "2026-12-15",
-   "archivo": "normativa-v20.html",
-   "tam": 2152914,
-   "sha256": "2747b291aa8c6760c0a43dad4a7af82607b9956dae0488797b1b52fddab04b55",
-   "notas": "Nuevo selector GDL / ZPN: ahora también reglamentos de Zapopan.\nZapopan: Normas Generales de los planes parciales, Construcción, Urbanización y más.\n119 artículos de Zapopan explicados en sencillo.",
+   "archivo": "normativa-v21.html",
+   "tam": 2185266,
+   "sha256": "84b3cbee4584b2cfcd8f5b5010538c490779b6fe6b088e1466e6c8399cf828cc",
+   "notas": "31 esquemas nuevos de Zapopan: alturas, restricción posterior, C.U.S. MAX, cajones y más.\nEn Zapopan ya aparece la sección Esquemas, con sus propios dibujos animados.",
    "llave": "p",
-   "firma": "ttWl4jCWqnrWYz2eS4VNpBIovaDMmx4FbZZ8kzbMv6TvDAReGMfZxhPY68nJ+C+fu0ReQUPMAm8OIKdqro4OMA=="
+   "firma": "04ZhA0bdMX+tE0sOwQzVnBG+WTTVs3SpWJuVdaUJ6/IUrlpwpeujGylibwR8p27Ad/H7FBdtKuO00g7Pv4KnTA=="
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",

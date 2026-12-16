@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v192",
- "seq": 192,
+ "v": "v193",
+ "seq": 193,
  "fecha": "2026-12-15",
- "archivo": "app-v192.html",
- "tam": 2618999,
- "sha256": "ee2d097b8e2b76c2d6f449c3374459242e4d12d85af2ad8740b5db8eb199435e",
- "notas": "Ahora también consulta predios de Zapopan: por clave, domicilio o tocando el mapa.\nZapopan: normas del Plan Parcial 2023, cajones, C.U.S. MAX, giros y pre-dictamen.\nZapopan: croquis y DXF con entorno, riesgos cercanos y ligas a sus Normas Generales.\nEl distintivo GDL o ZPN cambia solo según el predio; el mapa abre en zonificación.",
+ "archivo": "app-v193.html",
+ "tam": 2630431,
+ "sha256": "e57aa37effdaea3406f8465d3a43ce3d9e514a97daa3c4b0e34cbcf926b98af1",
+ "notas": "Un aviso animado presenta lo nuevo de Zapopan y te deja probar con un predio real.\nCada herramienta muestra con qué municipios funciona: GDL, ZPN o ambos.",
  "llave": "p",
- "firma": "dXsnHrVwPmul/TO6WFZvD8+c+RyNehnDkkJQKe5b+Vhsqq6wZvGG7BWPIPZeeQKCQvuips4lMXtludBRqPN2xg=="
+ "firma": "AtQlDdPgiB9BZUy+CQFSL02PyGRoqLuDyxu9ir0ZIqFvOaiUIfjZ4IwrIGHtuKYxLIqhbwgtfudU9HAuQCgGbA=="
 }
