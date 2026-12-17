@@ -21,12 +21,14 @@
   {"seq": 17, "v": "v16", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26.", "Cada artículo reformado lleva a su página del PDF del reglamento."]}
  ],
  "tarifaria": [
+  {"seq": 12, "v": "v13", "fecha": "2026-12-16", "notas": ["Express más simple: por concepto solo m² totales, ductos, escaleras y coeficientes.", "Los m² de sótanos se separan en el paso 3 y se restan solos del total.", "Puedes escribir directo los m² de coeficientes, también en el detallado.", "El paso 5 muestra el CUS del proyecto junto al COS."]},
   {"seq": 11, "v": "v12", "fecha": "2026-12-08", "notas": ["Ya encuentra las calles con comillas en el nombre.", "Las consultas guardadas hace más de 30 días se vuelven a pedir al servidor."]},
   {"seq": 10, "v": "v11", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva, igual en todas las herramientas.", "Se abre en modo claro para leer mejor las tablas."]},
   {"seq": 9, "v": "v10", "fecha": "2026-12-05", "notas": ["El modo express ya incluye todos los cobros del detallado."]},
   {"seq": 8, "v": "v9", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26."]}
  ],
  "solapa": [
+  {"seq": 12, "v": "v13", "fecha": "2026-12-16", "notas": ["Express más simple: por concepto solo m² totales, ductos, escaleras y coeficientes.", "Los m² de sótanos se separan en el paso 3 y se restan solos del total.", "Puedes escribir directo los m² de coeficientes, también en el detallado.", "El paso 5 muestra el CUS del proyecto junto al COS."]},
   {"seq": 11, "v": "v12", "fecha": "2026-12-08", "notas": ["Recibe los datos que llenaste en la Solicitud Multitrámite.", "Ya encuentra las calles con comillas en el nombre."]},
   {"seq": 10, "v": "v11", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva, igual en todas las herramientas."]},
   {"seq": 9, "v": "v10", "fecha": "2026-12-05", "notas": ["El modo express ya incluye todos los cobros del detallado."]},
