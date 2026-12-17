@@ -15,27 +15,27 @@
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
-   "v": "v12",
-   "seq": 11,
-   "fecha": "2026-12-07",
-   "archivo": "tarifaria-v12.html",
-   "tam": 2546234,
-   "sha256": "46ee865443bdd6afe129102487d5368fdbaed83e9fdfa10ee12e5b26938584ec",
-   "notas": "",
+   "v": "v13",
+   "seq": 12,
+   "fecha": "2026-12-16",
+   "archivo": "tarifaria-v13.html",
+   "tam": 2552966,
+   "sha256": "cd0f676d61a120bb3ca1335c449a72e7e8ad24ab25168d572457a1476c0d1348",
+   "notas": "Express más simple: por concepto solo m² totales, ductos, escaleras y coeficientes.\nLos m² de sótanos se separan en el paso 3 y se restan solos del total.\nPuedes escribir directo los m² de coeficientes, también en el detallado.\nEl paso 5 muestra el CUS del proyecto junto al COS.",
    "llave": "p",
-   "firma": "y/lcvq1TMKYA+N95akOL67v9GIEKXJwA0RBEhePkH1rqGL7UYXQuojuN8cJhKBZx7a/b4yzYa2iw0ZRGn+5hDg=="
+   "firma": "vB6IoZEAMC3CuEoYtdXsxajGX3YNsAFT1//li4EITpyub+au1dILbRNX+NTERSNe0KbsycWUYq9BdW7YoDID/g=="
   },
   "solapa": {
    "nom": "Solapa Automática",
-   "v": "v12",
-   "seq": 11,
-   "fecha": "2026-12-07",
-   "archivo": "solapa-v12.html",
-   "tam": 2549135,
-   "sha256": "abd38a90e253aaec3751c0288a25c91a9ebbb5579aef0e2e5ab1e375ac34e9d2",
-   "notas": "",
+   "v": "v13",
+   "seq": 12,
+   "fecha": "2026-12-16",
+   "archivo": "solapa-v13.html",
+   "tam": 2552575,
+   "sha256": "b8cc696778fddfc7a377a2c1269a1bbe43c58e4764634030de6d4e3a5657f4a1",
+   "notas": "Express más simple: por concepto solo m² totales, ductos, escaleras y coeficientes.\nLos m² de sótanos se separan en el paso 3 y se restan solos del total.\nPuedes escribir directo los m² de coeficientes, también en el detallado.\nEl paso 5 muestra el CUS del proyecto junto al COS.",
    "llave": "p",
-   "firma": "S4UxDl2ZRTz3CWnmBlOyQ+eZOsCLOHYXbSE15yZYZh7iz7nPpUW3pON/cvqDLbiz/8+iHnU3oneLAIARp9sPoQ=="
+   "firma": "gDhD1D6WRXbu+PNzWHdrHo1y5MxF/Ykngt4vnd0My59Kg4wzTlKN9gQ6qdtjC3gRt/5x3udeoA9QaVjiVxr35Q=="
   },
   "solicitud": {
    "nom": "Solicitud Multitrámite",
