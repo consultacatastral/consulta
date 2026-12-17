@@ -15,6 +15,7 @@
   {"seq": 184, "v": "v184", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26.", "Google Maps abre con un marcador en el predio.", "El cuadro de construcción del DXF usa los mismos linderos que las cotas."]}
  ],
  "normativa": [
+  {"seq": 24, "v": "v23", "fecha": "2026-12-17", "notas": ["Nuevas leyes de transparencia: la Ley General (en los tres municipios) y el reglamento de Guadalajara.", "El buscador muestra primero lo que dice el reglamento y después las recomendaciones.", "6 esquemas de transparencia: plazos, recurso de revisión, clasificación y costos.", "Código Urbano, Zonificación Estatal, Giros, Catastro y más, explicados artículo por artículo."]},
   {"seq": 23, "v": "v22", "fecha": "2026-12-17", "notas": ["Nuevo municipio TLQ: Plan Parcial y Reglamento de Zonificación Urbana de Tlaquepaque.", "18 esquemas de Tlaquepaque: cuartos, baños, patios, escaleras, lotes y más.", "Todo el reglamento de Tlaquepaque y los de Zapopan, explicados en sencillo."]},
   {"seq": 22, "v": "v21", "fecha": "2026-12-16", "notas": ["31 esquemas nuevos de Zapopan: alturas, restricción posterior, C.U.S. MAX, cajones y más.", "En Zapopan ya aparece la sección Esquemas, con sus propios dibujos animados."]},
   {"seq": 21, "v": "v20", "fecha": "2026-12-15", "notas": ["Nuevo selector GDL / ZPN: ahora también reglamentos de Zapopan.", "Zapopan: Normas Generales de los planes parciales, Construcción, Urbanización y más.", "119 artículos de Zapopan explicados en sencillo."]},
