@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v194",
- "seq": 194,
- "fecha": "2026-12-16",
- "archivo": "app-v194.html",
- "tam": 2638219,
- "sha256": "7f93f01a59595cb9d04e4b5f12faa31595c2596ca000b144e9a0adf3f5f95bba",
- "notas": "El precálculo de la ficha trae el Express nuevo: m² totales, ductos, escaleras y coeficientes.\nLos m² de sótanos se separan en el paso 3; puedes escribir directo los m² de coeficientes.",
+ "v": "v195",
+ "seq": 195,
+ "fecha": "2026-12-17",
+ "archivo": "app-v195.html",
+ "tam": 2672347,
+ "sha256": "91214fec6123f299cfc95c4cc5e9ff2588e85548a272ca97bf93c91ca3758ff6",
+ "notas": "Ahora también Tlaquepaque: toca el predio en el mapa o búscalo por domicilio.\nTlaquepaque: zonificación 2021, normas, usos, protección patrimonial e ICUS del plan.\nTlaquepaque: croquis y DXF con entorno, riesgos cercanos y pre-dictamen.\nUn aviso presenta Zapopan y Tlaquepaque juntos y te deja probar cada uno.",
  "llave": "p",
- "firma": "ZQO8zOxR7ReXDFRczhv5eBpWVhdkeT3gN6lk7lwkt4F3S/bnZ2BM7qb095h/zZ4DCqO4/F/t4UNpBNxfIaIy1w=="
+ "firma": "VzRcEh+7GRtFv5uANA1vfwDqBk0jbVi7Cj/k3LaASmpaPw/zTQSFZ0QliZs2qPlb+W8qTLGO93ZyuswvzEFHtg=="
 }

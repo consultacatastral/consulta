@@ -3,15 +3,15 @@
  "herr": {
   "normativa": {
    "nom": "Consulta Normativa",
-   "v": "v21",
-   "seq": 22,
-   "fecha": "2026-12-15",
-   "archivo": "normativa-v21.html",
-   "tam": 2185266,
-   "sha256": "84b3cbee4584b2cfcd8f5b5010538c490779b6fe6b088e1466e6c8399cf828cc",
-   "notas": "31 esquemas nuevos de Zapopan: alturas, restricción posterior, C.U.S. MAX, cajones y más.\nEn Zapopan ya aparece la sección Esquemas, con sus propios dibujos animados.",
+   "v": "v22",
+   "seq": 23,
+   "fecha": "2026-12-17",
+   "archivo": "normativa-v22.html",
+   "tam": 2611632,
+   "sha256": "5970a4fd9c02c34e2c4f8a4092fc3949f76bce0fc6211c2598d3685544515c67",
+   "notas": "Nuevo municipio TLQ: Plan Parcial y Reglamento de Zonificación Urbana de Tlaquepaque.\n18 esquemas de Tlaquepaque: cuartos, baños, patios, escaleras, lotes y más.\nTodo el reglamento de Tlaquepaque y los de Zapopan, explicados en sencillo.",
    "llave": "p",
-   "firma": "04ZhA0bdMX+tE0sOwQzVnBG+WTTVs3SpWJuVdaUJ6/IUrlpwpeujGylibwR8p27Ad/H7FBdtKuO00g7Pv4KnTA=="
+   "firma": "PI6UJGxcZWSnFHyEBWIDG9s1PcCEfElYShlwSzmtxjUaisaZtcmAg7l5ImDysvZyFNRAULr2y6DmSVwiuoec0Q=="
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
