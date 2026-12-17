@@ -3,15 +3,15 @@
  "herr": {
   "normativa": {
    "nom": "Consulta Normativa",
-   "v": "v22",
-   "seq": 23,
+   "v": "v23",
+   "seq": 24,
    "fecha": "2026-12-17",
-   "archivo": "normativa-v22.html",
-   "tam": 2611632,
-   "sha256": "5970a4fd9c02c34e2c4f8a4092fc3949f76bce0fc6211c2598d3685544515c67",
-   "notas": "Nuevo municipio TLQ: Plan Parcial y Reglamento de Zonificación Urbana de Tlaquepaque.\n18 esquemas de Tlaquepaque: cuartos, baños, patios, escaleras, lotes y más.\nTodo el reglamento de Tlaquepaque y los de Zapopan, explicados en sencillo.",
+   "archivo": "normativa-v23.html",
+   "tam": 2810108,
+   "sha256": "be201df783785658d52217c3028eb0336493e9bda0d69cad3ce3b1f774c67831",
+   "notas": "Nuevas leyes de transparencia: la Ley General (en los tres municipios) y el reglamento de Guadalajara.\nEl buscador muestra primero lo que dice el reglamento y después las recomendaciones.\n6 esquemas de transparencia: plazos, recurso de revisión, clasificación y costos.\nCódigo Urbano, Zonificación Estatal, Giros, Catastro y más, explicados artículo por artículo.",
    "llave": "p",
-   "firma": "PI6UJGxcZWSnFHyEBWIDG9s1PcCEfElYShlwSzmtxjUaisaZtcmAg7l5ImDysvZyFNRAULr2y6DmSVwiuoec0Q=="
+   "firma": "FRxDVpugdaTL8gMCsfyy73j+fg8L/XlyKrIlKz3/tokhjhGU+IKMl1nZkZeRw/gxjQHD9B+KxenTfd/NhHKRSA=="
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
