@@ -1,7 +1,7 @@
 {
- "name": "Consulta Catastral · Guadalajara y Zapopan",
+ "name": "Consulta Catastral · Guadalajara, Zapopan y Tlaquepaque",
  "short_name": "Consulta Catastral",
- "description": "Herramientas gratuitas y no oficiales para consultar predios de Guadalajara y Zapopan.",
+ "description": "Herramientas gratuitas y no oficiales para consultar predios de Guadalajara, Zapopan y Tlaquepaque.",
  "lang": "es",
  "start_url": "./?app=1",
  "scope": "./",
