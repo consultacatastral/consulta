@@ -149,7 +149,7 @@ html:not(.ficha) .solo-ficha{display:none}html.ficha .no-ficha{display:none}
 #esp-b{max-width:240px;margin-top:28px}
 @media (prefers-reduced-motion:reduce){.bar>div{animation:none;width:60%}.seg .pill,.bt,.r,.dl,summary::after{transition:none}}
 [hidden]{display:none!important}
-.k .zmg{display:inline-flex;gap:5px;align-items:center;vertical-align:middle;margin-right:6px}.k .zp{padding:2px 7px;border-radius:6px;color:#fff;font-weight:800;letter-spacing:.06em;font-size:10.5px}.k .zp.g{background:#0f766e}.k .zp.z{background:#1e3a5f;position:relative}.k .zp.t{background:#9a3412;position:relative}.k .zp.z::after,.k .zp.t::after{content:"";position:absolute;inset:0;border-radius:6px;animation:zLate 2.2s cubic-bezier(.2,.6,.3,1) 4}@keyframes zLate{0%{box-shadow:0 0 0 0 rgba(30,58,95,.55)}100%{box-shadow:0 0 0 11px rgba(30,58,95,0)}}.k .zn{padding:2px 7px;border-radius:99px;background:#fef3c7;color:#92400e;font-size:10px;font-weight:800;letter-spacing:.06em}.zban{margin:14px auto 0;max-width:560px;padding:10px 14px;border-radius:12px;background:#eef3f9;border:1px solid #c9d6e6;color:#1e3a5f;font-size:14px;line-height:1.45;text-align:center}.k .zp.t::after{animation-name:tLate}@keyframes tLate{0%{box-shadow:0 0 0 0 rgba(154,52,18,.55)}100%{box-shadow:0 0 0 11px rgba(154,52,18,0)}}@media (prefers-reduced-motion:reduce){.k .zp.z::after,.k .zp.t::after{animation:none}}</style></head><body>
+.k .zmg{display:inline-flex;gap:5px;align-items:center;vertical-align:middle;margin-right:6px}.k .zp{padding:2px 7px;border-radius:6px;color:#fff;font-weight:800;letter-spacing:.06em;font-size:10.5px}.k .zp.g{background:#0f766e}.k .zp.z{background:#1e3a5f;position:relative}.k .zp.t{background:#9a3412;position:relative}.k .zp.z::after,.k .zp.t::after{content:"";position:absolute;inset:0;border-radius:6px;animation:zLate 2.2s cubic-bezier(.2,.6,.3,1) 4}@keyframes zLate{0%{box-shadow:0 0 0 0 rgba(30,58,95,.55)}100%{box-shadow:0 0 0 11px rgba(30,58,95,0)}}.k .zn{padding:2px 7px;border-radius:99px;background:#fef3c7;color:#92400e;font-size:10px;font-weight:800;letter-spacing:.06em}.zban{margin:14px auto 0;max-width:560px;padding:10px 14px;border-radius:12px;background:#eef3f9;border:1px solid #c9d6e6;color:#1e3a5f;font-size:14px;line-height:1.45;text-align:center}.k .zp.t::after{animation-name:tLate}@keyframes tLate{0%{box-shadow:0 0 0 0 rgba(154,52,18,.55)}100%{box-shadow:0 0 0 11px rgba(154,52,18,0)}}.zmej{margin:8px auto 0;max-width:560px;text-align:center;font-size:13px;color:var(--mute);line-height:1.45}.zmej span{white-space:nowrap}@media (prefers-reduced-motion:reduce){.k .zp.z::after,.k .zp.t::after{animation:none}}</style></head><body>
 
 <div id="esp" role="status">
  <svg class="lg" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f766e"></rect><g class="art" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity=".92"><rect pathLength="1" x="9" y="9" width="46" height="46" rx="3"></rect><path pathLength="1" d="M32 9v46M9 32h46"></path><path pathLength="1" d="M20.5 9v23M43.5 32v23"></path></g><g fill="#fff" fill-opacity="0"><rect class="lote" x="32" y="9" width="23" height="23"></rect><rect class="lote" x="32" y="32" width="11.5" height="23"></rect><rect class="lote" x="43.5" y="32" width="11.5" height="23"></rect><rect class="lote" x="9" y="32" width="23" height="23"></rect></g><g class="lupa"><g class="lens"><circle cx="27" cy="27" r="11.5" fill="#0f766e" stroke="#fff" stroke-width="4.2"></circle><rect x="22.5" y="21.5" width="9" height="11" fill="#ea580c"></rect><path d="M22.5 27h9" stroke="#0f766e" stroke-width="1.6"></path></g><path d="M35.5 35.5l12 12" stroke="#fff" stroke-width="6.5" stroke-linecap="round"></path></g></svg>
@@ -165,6 +165,7 @@ html:not(.ficha) .solo-ficha{display:none}html.ficha .no-ficha{display:none}
  <h1 class="glow">Consulta Catastral</h1>
  <p class="lead glow">Herramientas gratuitas para saber qué se puede construir en un predio de Guadalajara, Zapopan o Tlaquepaque.</p>
  <div class="zban glow" role="note"><b>Nuevo:</b> ahora también Zapopan y Tlaquepaque. Consulta Catastral y Consulta Normativa ya funcionan con los tres municipios.</div>
+ <p class="zmej glow">Se actualiza seguido: correcciones, reglamentos nuevos y más municipios.<span id="zmej-f"></span></p>
 
  <section class="card wa" aria-labelledby="t-wa">
   <div class="cab"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 10h6M9 13.5h4"/></svg></span><h2 id="t-wa">¿Te la mandaron por WhatsApp y no abre?</h2></div>
@@ -284,14 +285,17 @@ function liga(id, archivo, v, f){
   if (est) est.textContent = id === 'consulta' ? v + ' · se actualiza sola' : v + (f ? ' · ' + f : '');
 }
 function json(u){ return fetch(u + '?t=' + Date.now(), { cache: 'no-store' }).then(function(r){ if (!r.ok) throw 0; return r.json(); }); }
+var ultF = '';
+function ultima(f){ if (!f || f <= ultF) return; ultF = f; var e = document.getElementById('zmej-f'); if (e) e.textContent = ' Última actualización: ' + fecha(f) + '.'; }
 json('version.json').then(function(o){
   if (!/^app-v\d+\.html$/.test(o.archivo || '')) return;
+  ultima(o.fecha);
   liga('consulta', o.archivo, o.v, fecha(o.fecha));
   $('#ver-cc').textContent = o.v + ' · ' + fecha(o.fecha);
 }).catch(function(){});
 json('herramientas.json').then(function(o){
   var h = (o && o.herr) || {};
-  Object.keys(h).forEach(function(id){ var t = h[id]; if (/^[a-z]+-v\d+\.html$/.test(t.archivo || '')) liga(id, t.archivo, t.v, fecha(t.fecha)); });
+  Object.keys(h).forEach(function(id){ var t = h[id]; ultima(t.fecha); if (/^[a-z]+-v\d+\.html$/.test(t.archivo || '')) liga(id, t.archivo, t.v, fecha(t.fecha)); });
 }).catch(function(){});
 
 /* compartir */
