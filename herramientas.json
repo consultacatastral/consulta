@@ -3,15 +3,15 @@
  "herr": {
   "normativa": {
    "nom": "Consulta Normativa",
-   "v": "v24",
-   "seq": 25,
+   "v": "v25",
+   "seq": 26,
    "fecha": "2026-12-17",
-   "archivo": "normativa-v24.html",
-   "tam": 2816132,
-   "sha256": "a73fa30614317e88897bc5070aa5e05f74e819670c38e793caf2171cc979cd24",
-   "notas": "Toca una fracción, inciso o numeral para citar solo esa parte del artículo.\n«Copiar cita» la arma en bloque: con formato en Word y correo, y negritas en WhatsApp.\n«Copiar fundamentos» suma el formato «Citas en bloque».",
+   "archivo": "normativa-v25.html",
+   "tam": 2817400,
+   "sha256": "a9e6fc615ba6e4b37f19378a4c86582007daad703aa87a643b9894706c4e9c74",
+   "notas": "Antes de copiar una cita ves cómo queda y eliges: copiar, WhatsApp, correo o imprimir.\nLa cita en bloque ya no lleva nota al pie: es el texto del reglamento tal cual.",
    "llave": "p",
-   "firma": "00bvkVQJBpGMfQwUoeWrf0yjmP0JgigzVyy1ruUvQsmfzZylbVwTIzz57mCVTwjufnXvBCI7OYyFIjF4ddNHgQ=="
+   "firma": "N1I+gNYA+1jxvtpfiyDhCzeguG+iRUS9thbNTxMe9Mk0ucCcnDQ23zVEqwash+cyJxBDrKYIHFC1TjOUVMTvlw=="
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
