@@ -15,6 +15,7 @@
   {"seq": 184, "v": "v184", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26.", "Google Maps abre con un marcador en el predio.", "El cuadro de construcción del DXF usa los mismos linderos que las cotas."]}
  ],
  "normativa": [
+  {"seq": 26, "v": "v25", "fecha": "2026-12-17", "notas": ["Antes de copiar una cita ves cómo queda y eliges: copiar, WhatsApp, correo o imprimir.", "La cita en bloque ya no lleva nota al pie: es el texto del reglamento tal cual."]},
   {"seq": 25, "v": "v24", "fecha": "2026-12-17", "notas": ["Toca una fracción, inciso o numeral para citar solo esa parte del artículo.", "«Copiar cita» la arma en bloque: con formato en Word y correo, y negritas en WhatsApp.", "«Copiar fundamentos» suma el formato «Citas en bloque»."]},
   {"seq": 24, "v": "v23", "fecha": "2026-12-17", "notas": ["Nuevas leyes de transparencia: la Ley General (en los tres municipios) y el reglamento de Guadalajara.", "El buscador muestra primero lo que dice el reglamento y después las recomendaciones.", "6 esquemas de transparencia: plazos, recurso de revisión, clasificación y costos.", "Código Urbano, Zonificación Estatal, Giros, Catastro y más, explicados artículo por artículo."]},
   {"seq": 23, "v": "v22", "fecha": "2026-12-17", "notas": ["Nuevo municipio TLQ: Plan Parcial y Reglamento de Zonificación Urbana de Tlaquepaque.", "18 esquemas de Tlaquepaque: cuartos, baños, patios, escaleras, lotes y más.", "Todo el reglamento de Tlaquepaque y los de Zapopan, explicados en sencillo."]},
