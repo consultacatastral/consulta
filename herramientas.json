@@ -3,15 +3,15 @@
  "herr": {
   "normativa": {
    "nom": "Consulta Normativa",
-   "v": "v23",
-   "seq": 24,
+   "v": "v24",
+   "seq": 25,
    "fecha": "2026-12-17",
-   "archivo": "normativa-v23.html",
-   "tam": 2810108,
-   "sha256": "be201df783785658d52217c3028eb0336493e9bda0d69cad3ce3b1f774c67831",
-   "notas": "Nuevas leyes de transparencia: la Ley General (en los tres municipios) y el reglamento de Guadalajara.\nEl buscador muestra primero lo que dice el reglamento y después las recomendaciones.\n6 esquemas de transparencia: plazos, recurso de revisión, clasificación y costos.\nCódigo Urbano, Zonificación Estatal, Giros, Catastro y más, explicados artículo por artículo.",
+   "archivo": "normativa-v24.html",
+   "tam": 2816132,
+   "sha256": "a73fa30614317e88897bc5070aa5e05f74e819670c38e793caf2171cc979cd24",
+   "notas": "",
    "llave": "p",
-   "firma": "FRxDVpugdaTL8gMCsfyy73j+fg8L/XlyKrIlKz3/tokhjhGU+IKMl1nZkZeRw/gxjQHD9B+KxenTfd/NhHKRSA=="
+   "firma": "00bvkVQJBpGMfQwUoeWrf0yjmP0JgigzVyy1ruUvQsmfzZylbVwTIzz57mCVTwjufnXvBCI7OYyFIjF4ddNHgQ=="
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
