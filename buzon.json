@@ -1,0 +1,5 @@
+{
+ "_leeme": "Buzón de sugerencias del inicio. url = dirección de la aplicación web de Google Apps Script que anota los mensajes. Con activo en false (o sin este archivo) el buzón no aparece; no hace falta publicar otra versión.",
+ "activo": true,
+ "url": "https://script.google.com/macros/s/AKfycbya2K-Ti6UiBXY6Hi3gq7BfiWVZV9_he4EmxI9uheonMOSSvaOSPTEC8kG3nDHoE52q5Q/exec"
+}
