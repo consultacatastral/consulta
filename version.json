@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v195",
- "seq": 195,
- "fecha": "2026-12-17",
- "archivo": "app-v195.html",
- "tam": 2672347,
- "sha256": "91214fec6123f299cfc95c4cc5e9ff2588e85548a272ca97bf93c91ca3758ff6",
- "notas": "Ahora también Tlaquepaque: toca el predio en el mapa o búscalo por domicilio.\nTlaquepaque: zonificación 2021, normas, usos, protección patrimonial e ICUS del plan.\nTlaquepaque: croquis y DXF con entorno, riesgos cercanos y pre-dictamen.\nUn aviso presenta Zapopan y Tlaquepaque juntos y te deja probar cada uno.",
+ "v": "v196",
+ "seq": 196,
+ "fecha": "2026-12-21",
+ "archivo": "app-v196.html",
+ "tam": 2679383,
+ "sha256": "481444474554a9faa7c78c37588a7cdced24382b81ca65523e775fcf720c43e6",
+ "notas": "Buzón de sugerencias en el inicio: cuenta una idea, una falla o un dato que no coincide.\nEn celular, los distintivos de municipio ya quedan dentro de cada tarjeta.",
  "llave": "p",
- "firma": "VzRcEh+7GRtFv5uANA1vfwDqBk0jbVi7Cj/k3LaASmpaPw/zTQSFZ0QliZs2qPlb+W8qTLGO93ZyuswvzEFHtg=="
+ "firma": "8RbDzl8GkWCjzUMryuzRKuP3jg6+reILT7iG1pEhN3SlzjElHz+ZOTn31ccp8YzWTApvXnoeMONN/q5wyx0r4g=="
 }
