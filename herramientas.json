@@ -63,15 +63,15 @@
   },
   "historica": {
    "nom": "Consulta Histórica",
-   "v": "v5",
-   "seq": 2,
+   "v": "v6",
+   "seq": 3,
    "fecha": "2026-12-23",
-   "archivo": "historica-v5.html",
-   "tam": 176992,
-   "sha256": "e66c0c04bcb3f89475f4c6c714f10c92740bbfc07700a3ce789e28a4e2bad9d2",
-   "notas": "Las fotos de 1944 y 1961 ya coinciden con las calles de hoy, también al oriente.\nEn la traza puedes apagar el ajuste y ver la foto original.",
+   "archivo": "historica-v6.html",
+   "tam": 184868,
+   "sha256": "0e5fe3e727bdb5973a0749ced3fe239143ae8a73052142b9cec34f5ad2fe0139",
+   "notas": "La foto de 1944 ya coincide con las calles en el centro; en la v5 quedó corrida.\nLa foto de 1961 queda mejor acomodada a las calles de hoy.",
    "llave": "p",
-   "firma": "B7/lzsQ5RQpPRh2qXeVMB2tTObI5h3d38qcGnDmbzLFP1cwW4u+x8/LZ2EjgWkF9vsKrVPOJspHT6D5Q9Xwl5Q=="
+   "firma": "D8HKr/3YtrZgpDNXRGFFqFlxEIaSiP9CJBo0xM6SSBp+8KKTH1Ww6dGtCSgL1hWB3tLMAsDmZCOI3mF4eKLtfQ=="
   }
  }
 }
