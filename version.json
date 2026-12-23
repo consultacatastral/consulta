@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v197",
- "seq": 197,
- "fecha": "2026-12-22",
- "archivo": "app-v197.html",
- "tam": 2682127,
- "sha256": "9df60867848ef700a2435aaee52aeeaad9845846f2c6c373ed0ccc21c936c71b",
- "notas": "Zapopan y Tlaquepaque: impresión y resumen usan las normas de su propio plan parcial.\nSi un servidor no responde, la ficha lo dice y te deja volver a consultar.\nEl patrimonio que se muestra es el del predio, no el del vecino.\nSi buscas dos predios seguidos, siempre queda el último que pediste.",
+ "v": "v200",
+ "seq": 200,
+ "fecha": "2026-12-23",
+ "archivo": "app-v200.html",
+ "tam": 2721763,
+ "sha256": "cf985466605fab57c929d221aeb46baa768f8c7f2db56382596e6d68ee5d1354",
+ "notas": "Nueva herramienta en el inicio: Consulta Histórica, con fotos aéreas desde 1944.\nDesde la ficha puedes comparar el antes y el después de tu predio.\nEntorno: calles, movilidad, agua y equipamiento en los tres municipios.\nTlaquepaque y Zapopan: sección de calle, 3D y coeficientes corregidos.",
  "llave": "p",
- "firma": "lCk157Cmbz0JSbFjn+6FkNKnBlGbzrh12SVjUSlXa+J0u8J5iu2JS2KOQA2/L1Ti286Cfb70XLwsv7I464y5kw=="
+ "firma": "0j9g5ncCY5/voWo+FF2hifan+EdVLdujONz1MQ70h4P9BXgNajAqnQhwSCcaEzjlT7gI7cIXbjVyHUEXUMGkUQ=="
 }

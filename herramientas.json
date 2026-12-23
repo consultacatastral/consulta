@@ -3,15 +3,15 @@
  "herr": {
   "normativa": {
    "nom": "Consulta Normativa",
-   "v": "v25",
-   "seq": 26,
-   "fecha": "2026-12-17",
-   "archivo": "normativa-v25.html",
-   "tam": 2817400,
-   "sha256": "a9e6fc615ba6e4b37f19378a4c86582007daad703aa87a643b9894706c4e9c74",
-   "notas": "Antes de copiar una cita ves cómo queda y eliges: copiar, WhatsApp, correo o imprimir.\nLa cita en bloque ya no lleva nota al pie: es el texto del reglamento tal cual.",
+   "v": "v26",
+   "seq": 27,
+   "fecha": "2026-12-23",
+   "archivo": "normativa-v26.html",
+   "tam": 3128644,
+   "sha256": "9e8aa668d0bf73140e2946668df7e49528eb63fc5e5e8b21e92a6ca1e7232738",
+   "notas": "Guadalajara: siete reglamentos más, como Anuncios, Imagen Urbana y Medio Ambiente.\nTlaquepaque: Centro Histórico y Pueblo Mágico, y Reglamento de Construcciones.\nCentro Histórico de Tlaquepaque trae explicación en sencillo por artículo.",
    "llave": "p",
-   "firma": "N1I+gNYA+1jxvtpfiyDhCzeguG+iRUS9thbNTxMe9Mk0ucCcnDQ23zVEqwash+cyJxBDrKYIHFC1TjOUVMTvlw=="
+   "firma": "2E+7OiE+9GcsDuQHba5mONQvTToo+X9h7A4Tt4A2C6RKDAfMWy4ySBZ3kvgtomvO04ypvJy8AVng5E4DZayJQg=="
   },
   "tarifaria": {
    "nom": "Consulta Tarifaria",
@@ -63,15 +63,15 @@
   },
   "historica": {
    "nom": "Consulta Histórica",
-   "v": "v0",
-   "seq": 0,
-   "fecha": "",
-   "archivo": "",
-   "tam": 0,
-   "sha256": "",
-   "notas": "",
-   "llave": "",
-   "firma": ""
+   "v": "v4",
+   "seq": 1,
+   "fecha": "2026-12-23",
+   "archivo": "historica-v4.html",
+   "tam": 151288,
+   "sha256": "b7a0ad0d631f79d8c1b64705fcb51f11c3eafb8c0d4ffa4e11616193618b8baa",
+   "notas": "Compara dos años con cortina, lupa o mezcla, y recorre la línea del tiempo.\nLas calles y los predios de hoy se dibujan sobre la foto antigua.\nExplosiones de 1992, y edificios desaparecidos y conservados del centro.\nFuera de Guadalajara, fotos de satélite de 2012 a la fecha con su mes.",
+   "llave": "p",
+   "firma": "l4KxpYU3JJspQ9WVsNlrHfUnlE6xQ3irJufWntK1kF2NnJqN59YvQtAhEvBnYa00h1zsi0S+m8DahtHvvDjWCA=="
   }
  }
 }
