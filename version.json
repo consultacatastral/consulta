@@ -1,12 +1,12 @@
 {
  "app": "consulta-catastral",
- "v": "v196",
- "seq": 196,
- "fecha": "2026-12-21",
- "archivo": "app-v196.html",
- "tam": 2679383,
- "sha256": "481444474554a9faa7c78c37588a7cdced24382b81ca65523e775fcf720c43e6",
- "notas": "Buzón de sugerencias en el inicio: cuenta una idea, una falla o un dato que no coincide.\nEn celular, los distintivos de municipio ya quedan dentro de cada tarjeta.",
+ "v": "v197",
+ "seq": 197,
+ "fecha": "2026-12-22",
+ "archivo": "app-v197.html",
+ "tam": 2682127,
+ "sha256": "9df60867848ef700a2435aaee52aeeaad9845846f2c6c373ed0ccc21c936c71b",
+ "notas": "Zapopan y Tlaquepaque: impresión y resumen usan las normas de su propio plan parcial.\nSi un servidor no responde, la ficha lo dice y te deja volver a consultar.\nEl patrimonio que se muestra es el del predio, no el del vecino.\nSi buscas dos predios seguidos, siempre queda el último que pediste.",
  "llave": "p",
- "firma": "8RbDzl8GkWCjzUMryuzRKuP3jg6+reILT7iG1pEhN3SlzjElHz+ZOTn31ccp8YzWTApvXnoeMONN/q5wyx0r4g=="
+ "firma": "lCk157Cmbz0JSbFjn+6FkNKnBlGbzrh12SVjUSlXa+J0u8J5iu2JS2KOQA2/L1Ti286Cfb70XLwsv7I464y5kw=="
 }
