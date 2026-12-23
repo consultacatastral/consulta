@@ -60,6 +60,18 @@
    "notas": "",
    "llave": "p",
    "firma": "Bw3p3eETB6gtmLdMoiN+SQ+TWRb9eM1ZEZXhyKRL+/92IyVFPlosvz4Xe5VKvTwBZQD3O04E+pk9fvlUEbKF3w=="
+  },
+  "historica": {
+   "nom": "Consulta Histórica",
+   "v": "v0",
+   "seq": 0,
+   "fecha": "",
+   "archivo": "",
+   "tam": 0,
+   "sha256": "",
+   "notas": "",
+   "llave": "",
+   "firma": ""
   }
  }
 }

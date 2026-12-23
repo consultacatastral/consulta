@@ -1,6 +1,7 @@
 {
  "_leeme": "Notas de cada versión, para el aviso «Novedades» del inicio y para el historial «¿Qué hay de nuevo?». Solo texto: no se firma y no decide nada de la descarga. seq = el de version.json (consulta) o herramientas.json (las demás). Al publicar, agregar la entrada nueva arriba con el seq que tendrá al firmarse (consulta: el número de la versión; herramientas: el seq vigente + 1). firmar.py copia estas notas a version.json y herramientas.json. Máximo 10 por herramienta; de 1 a 4 renglones de menos de 90 caracteres.",
  "consulta": [
+  {"seq": 200, "v": "v200", "fecha": "2026-12-23", "notas": ["Nueva herramienta en el inicio: Consulta Histórica, con fotos aéreas desde 1944.", "Desde la ficha puedes comparar el antes y el después de tu predio.", "Entorno: calles, movilidad, agua y equipamiento en los tres municipios.", "Tlaquepaque y Zapopan: sección de calle, 3D y coeficientes corregidos."]},
   {"seq": 197, "v": "v197", "fecha": "2026-12-22", "notas": ["Zapopan y Tlaquepaque: impresión y resumen usan las normas de su propio plan parcial.", "Si un servidor no responde, la ficha lo dice y te deja volver a consultar.", "El patrimonio que se muestra es el del predio, no el del vecino.", "Si buscas dos predios seguidos, siempre queda el último que pediste."]},
   {"seq": 196, "v": "v196", "fecha": "2026-12-21", "notas": ["Buzón de sugerencias en el inicio: cuenta una idea, una falla o un dato que no coincide.", "En celular, los distintivos de municipio ya quedan dentro de cada tarjeta."]},
   {"seq": 195, "v": "v195", "fecha": "2026-12-17", "notas": ["Ahora también Tlaquepaque: toca el predio en el mapa o búscalo por domicilio.", "Tlaquepaque: zonificación 2021, normas, usos, protección patrimonial e ICUS del plan.", "Tlaquepaque: croquis y DXF con entorno, riesgos cercanos y pre-dictamen.", "Un aviso presenta Zapopan y Tlaquepaque juntos y te deja probar cada uno."]},
@@ -17,6 +18,7 @@
   {"seq": 184, "v": "v184", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26.", "Google Maps abre con un marcador en el predio.", "El cuadro de construcción del DXF usa los mismos linderos que las cotas."]}
  ],
  "normativa": [
+  {"seq": 27, "v": "v26", "fecha": "2026-12-23", "notas": ["Guadalajara: siete reglamentos más, como Anuncios, Imagen Urbana y Medio Ambiente.", "Tlaquepaque: Centro Histórico y Pueblo Mágico, y Reglamento de Construcciones.", "Centro Histórico de Tlaquepaque trae explicación en sencillo por artículo."]},
   {"seq": 26, "v": "v25", "fecha": "2026-12-17", "notas": ["Antes de copiar una cita ves cómo queda y eliges: copiar, WhatsApp, correo o imprimir.", "La cita en bloque ya no lleva nota al pie: es el texto del reglamento tal cual."]},
   {"seq": 25, "v": "v24", "fecha": "2026-12-17", "notas": ["Toca una fracción, inciso o numeral para citar solo esa parte del artículo.", "«Copiar cita» la arma en bloque: con formato en Word y correo, y negritas en WhatsApp.", "«Copiar fundamentos» suma el formato «Citas en bloque»."]},
   {"seq": 24, "v": "v23", "fecha": "2026-12-17", "notas": ["Nuevas leyes de transparencia: la Ley General (en los tres municipios) y el reglamento de Guadalajara.", "El buscador muestra primero lo que dice el reglamento y después las recomendaciones.", "6 esquemas de transparencia: plazos, recurso de revisión, clasificación y costos.", "Código Urbano, Zonificación Estatal, Giros, Catastro y más, explicados artículo por artículo."]},
@@ -58,5 +60,8 @@
   {"seq": 3, "v": "v3", "fecha": "2026-12-06", "notas": ["Guía en sencillo con videos de cómo dibujar cada lámina."]},
   {"seq": 2, "v": "v2", "fecha": "2026-12-05", "notas": ["Gráficas de COS, CUS y área ajardinada, y planta con el desplante.", "Lee los polígonos de tu DXF y lleva los datos a Tarifaria y Solapa.", "Escenarios lado a lado y guardar o abrir tu cédula."]},
   {"seq": 1, "v": "v1", "fecha": "2026-12-05", "notas": ["Primera versión, con asistente y la guía en sencillo."]}
+ ],
+ "historica": [
+  {"seq": 1, "v": "v4", "fecha": "2026-12-23", "notas": ["Compara dos años con cortina, lupa o mezcla, y recorre la línea del tiempo.", "Las calles y los predios de hoy se dibujan sobre la foto antigua.", "Explosiones de 1992, y edificios desaparecidos y conservados del centro.", "Fuera de Guadalajara, fotos de satélite de 2012 a la fecha con su mes."]}
  ]
 }
