@@ -62,6 +62,7 @@
   {"seq": 1, "v": "v1", "fecha": "2026-12-05", "notas": ["Primera versión, con asistente y la guía en sencillo."]}
  ],
  "historica": [
+  {"seq": 2, "v": "v5", "fecha": "2026-12-23", "notas": ["Las fotos de 1944 y 1961 ya coinciden con las calles de hoy, también al oriente.", "En la traza puedes apagar el ajuste y ver la foto original."]},
   {"seq": 1, "v": "v4", "fecha": "2026-12-23", "notas": ["Compara dos años con cortina, lupa o mezcla, y recorre la línea del tiempo.", "Las calles y los predios de hoy se dibujan sobre la foto antigua.", "Explosiones de 1992, y edificios desaparecidos y conservados del centro.", "Fuera de Guadalajara, fotos de satélite de 2012 a la fecha con su mes."]}
  ]
 }
