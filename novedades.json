@@ -1,6 +1,7 @@
 {
  "_leeme": "Notas de cada versión, para el aviso «Novedades» del inicio y para el historial «¿Qué hay de nuevo?». Solo texto: no se firma y no decide nada de la descarga. seq = el de version.json (consulta) o herramientas.json (las demás). Al publicar, agregar la entrada nueva arriba con el seq que tendrá al firmarse (consulta: el número de la versión; herramientas: el seq vigente + 1). firmar.py copia estas notas a version.json y herramientas.json. Máximo 10 por herramienta; de 1 a 4 renglones de menos de 90 caracteres.",
  "consulta": [
+  {"seq": 197, "v": "v197", "fecha": "2026-12-22", "notas": ["Zapopan y Tlaquepaque: impresión y resumen usan las normas de su propio plan parcial.", "Si un servidor no responde, la ficha lo dice y te deja volver a consultar.", "El patrimonio que se muestra es el del predio, no el del vecino.", "Si buscas dos predios seguidos, siempre queda el último que pediste."]},
   {"seq": 196, "v": "v196", "fecha": "2026-12-21", "notas": ["Buzón de sugerencias en el inicio: cuenta una idea, una falla o un dato que no coincide.", "En celular, los distintivos de municipio ya quedan dentro de cada tarjeta."]},
   {"seq": 195, "v": "v195", "fecha": "2026-12-17", "notas": ["Ahora también Tlaquepaque: toca el predio en el mapa o búscalo por domicilio.", "Tlaquepaque: zonificación 2021, normas, usos, protección patrimonial e ICUS del plan.", "Tlaquepaque: croquis y DXF con entorno, riesgos cercanos y pre-dictamen.", "Un aviso presenta Zapopan y Tlaquepaque juntos y te deja probar cada uno."]},
   {"seq": 194, "v": "v194", "fecha": "2026-12-16", "notas": ["El precálculo de la ficha trae el Express nuevo: m² totales, ductos, escaleras y coeficientes.", "Los m² de sótanos se separan en el paso 3; puedes escribir directo los m² de coeficientes."]},
@@ -28,6 +29,7 @@
   {"seq": 17, "v": "v16", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26.", "Cada artículo reformado lleva a su página del PDF del reglamento."]}
  ],
  "tarifaria": [
+  {"seq": 13, "v": "v14", "fecha": "2026-12-22", "notas": ["Express: los m² de sótanos se cobran aunque detalles por nivel.", "Copiar un nivel también copia los m² de coeficientes que escribiste.", "Avisa si los sótanos o los coeficientes pasan del total del concepto."]},
   {"seq": 12, "v": "v13", "fecha": "2026-12-16", "notas": ["Express más simple: por concepto solo m² totales, ductos, escaleras y coeficientes.", "Los m² de sótanos se separan en el paso 3 y se restan solos del total.", "Puedes escribir directo los m² de coeficientes, también en el detallado.", "El paso 5 muestra el CUS del proyecto junto al COS."]},
   {"seq": 11, "v": "v12", "fecha": "2026-12-08", "notas": ["Ya encuentra las calles con comillas en el nombre.", "Las consultas guardadas hace más de 30 días se vuelven a pedir al servidor."]},
   {"seq": 10, "v": "v11", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva, igual en todas las herramientas.", "Se abre en modo claro para leer mejor las tablas."]},
@@ -35,6 +37,7 @@
   {"seq": 8, "v": "v9", "fecha": "2026-12-05", "notas": ["Al día con la reforma al Reglamento de Giros del 06/11/26."]}
  ],
  "solapa": [
+  {"seq": 13, "v": "v14", "fecha": "2026-12-22", "notas": ["Express: los m² de sótanos se cobran aunque detalles por nivel.", "Copiar un nivel también copia los m² de coeficientes que escribiste.", "Avisa si los sótanos o los coeficientes pasan del total del concepto.", "El patrimonio que se muestra es el del predio, no el del vecino."]},
   {"seq": 12, "v": "v13", "fecha": "2026-12-16", "notas": ["Express más simple: por concepto solo m² totales, ductos, escaleras y coeficientes.", "Los m² de sótanos se separan en el paso 3 y se restan solos del total.", "Puedes escribir directo los m² de coeficientes, también en el detallado.", "El paso 5 muestra el CUS del proyecto junto al COS."]},
   {"seq": 11, "v": "v12", "fecha": "2026-12-08", "notas": ["Recibe los datos que llenaste en la Solicitud Multitrámite.", "Ya encuentra las calles con comillas en el nombre."]},
   {"seq": 10, "v": "v11", "fecha": "2026-12-05", "notas": ["Barra de navegación nueva, igual en todas las herramientas."]},
@@ -42,6 +45,7 @@
   {"seq": 8, "v": "v9", "fecha": "2026-12-05", "notas": ["Correcciones de la solapa: tema, letreros del croquis y datos."]}
  ],
  "solicitud": [
+  {"seq": 9, "v": "v13", "fecha": "2026-12-22", "notas": ["La advertencia de «no guardado» ya solo se quita al descargar el PDF.", "El valor patrimonial se toma del predio, no del vecino."]},
   {"seq": 8, "v": "v12", "fecha": "2026-12-08", "notas": ["Distrito y subdistrito se llenan solos al escribir la clave catastral.", "Si el predio está en un polígono de protección, se marca el valor patrimonial.", "Alineamiento, número oficial, refrendo y cambio de director ya traen sus requisitos.", "«Borrar todo» ahora también limpia las respuestas del lateral y las casillas marcadas."]},
   {"seq": 7, "v": "v10", "fecha": "2026-12-08", "notas": ["Al escribir la clave catastral, el distrito y subdistrito ahora sí se llenan solos.", "El valor patrimonial solo se marca si el predio está clasificado o en un perímetro de protección.", "Si el subdistrito no aparece en la lista de planes, se escribe con el nombre que da el catastro."]},
   {"seq": 6, "v": "v9", "fecha": "2026-12-08", "notas": ["Requisitos de licencia con la misma tarjeta de Consulta Catastral.", "«Datos frecuentes» arriba, con varios directores y promotores.", "Botón «Pasar a la Solapa».", "Avisa si el distrito y subdistrito no coinciden con la clave."]},
