@@ -63,15 +63,15 @@
   },
   "historica": {
    "nom": "Consulta Histórica",
-   "v": "v4",
-   "seq": 1,
+   "v": "v5",
+   "seq": 2,
    "fecha": "2026-12-23",
-   "archivo": "historica-v4.html",
-   "tam": 151288,
-   "sha256": "b7a0ad0d631f79d8c1b64705fcb51f11c3eafb8c0d4ffa4e11616193618b8baa",
-   "notas": "Compara dos años con cortina, lupa o mezcla, y recorre la línea del tiempo.\nLas calles y los predios de hoy se dibujan sobre la foto antigua.\nExplosiones de 1992, y edificios desaparecidos y conservados del centro.\nFuera de Guadalajara, fotos de satélite de 2012 a la fecha con su mes.",
+   "archivo": "historica-v5.html",
+   "tam": 176992,
+   "sha256": "e66c0c04bcb3f89475f4c6c714f10c92740bbfc07700a3ce789e28a4e2bad9d2",
+   "notas": "Las fotos de 1944 y 1961 ya coinciden con las calles de hoy, también al oriente.\nEn la traza puedes apagar el ajuste y ver la foto original.",
    "llave": "p",
-   "firma": "l4KxpYU3JJspQ9WVsNlrHfUnlE6xQ3irJufWntK1kF2NnJqN59YvQtAhEvBnYa00h1zsi0S+m8DahtHvvDjWCA=="
+   "firma": "B7/lzsQ5RQpPRh2qXeVMB2tTObI5h3d38qcGnDmbzLFP1cwW4u+x8/LZ2EjgWkF9vsKrVPOJspHT6D5Q9Xwl5Q=="
   }
  }
 }
