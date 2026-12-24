@@ -63,15 +63,15 @@
   },
   "historica": {
    "nom": "Consulta Histórica",
-   "v": "v7",
-   "seq": 4,
+   "v": "v8",
+   "seq": 5,
    "fecha": "2026-12-23",
-   "archivo": "historica-v7.html",
-   "tam": 189808,
-   "sha256": "c08c21f0eb69714234406230b996f64d63054191511f0726741a8f401bec64d5",
-   "notas": "Tres años más: 1968, 1971 y 2000, ya acomodados a las calles de hoy.\nLlegan a partes de Zapopan, Tlaquepaque, Tonalá y Tlajomulco.\nFuera de Guadalajara, esos años aparecen solo donde hay foto.",
+   "archivo": "historica-v8.html",
+   "tam": 184972,
+   "sha256": "df2e619585367ad1ac64239ea2eb873932322e0771f843b2ca395b4e0f83f34e",
+   "notas": "Se retiran las fotos de 1968, 1971 y 2000: se veían poco claras y pesaban mucho.\nLas ligas con esos años abren el año más cercano.",
    "llave": "p",
-   "firma": "MvUlfksSLNawwgRcYF6XSHc56Nc8H2tKGW9dwoS3oJXjzkzA/ntvFl3PhadUPHP/s+bRF7g9pQvW0+6bDzAYrQ=="
+   "firma": "sDyJPs0jnDz0L8oEc8rydNPoAmwpOXnPErTE+VEpEmGkjNQPeQqV0v3HhVmQTH0l6mth+D/fyeLihPSvsSSC5Q=="
   }
  }
 }
