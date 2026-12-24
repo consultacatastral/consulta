@@ -63,15 +63,15 @@
   },
   "historica": {
    "nom": "Consulta Histórica",
-   "v": "v6",
-   "seq": 3,
+   "v": "v7",
+   "seq": 4,
    "fecha": "2026-12-23",
-   "archivo": "historica-v6.html",
-   "tam": 184868,
-   "sha256": "0e5fe3e727bdb5973a0749ced3fe239143ae8a73052142b9cec34f5ad2fe0139",
-   "notas": "La foto de 1944 ya coincide con las calles en el centro; en la v5 quedó corrida.\nLa foto de 1961 queda mejor acomodada a las calles de hoy.",
+   "archivo": "historica-v7.html",
+   "tam": 189808,
+   "sha256": "c08c21f0eb69714234406230b996f64d63054191511f0726741a8f401bec64d5",
+   "notas": "Tres años más: 1968, 1971 y 2000, ya acomodados a las calles de hoy.\nLlegan a partes de Zapopan, Tlaquepaque, Tonalá y Tlajomulco.\nFuera de Guadalajara, esos años aparecen solo donde hay foto.",
    "llave": "p",
-   "firma": "D8HKr/3YtrZgpDNXRGFFqFlxEIaSiP9CJBo0xM6SSBp+8KKTH1Ww6dGtCSgL1hWB3tLMAsDmZCOI3mF4eKLtfQ=="
+   "firma": "MvUlfksSLNawwgRcYF6XSHc56Nc8H2tKGW9dwoS3oJXjzkzA/ntvFl3PhadUPHP/s+bRF7g9pQvW0+6bDzAYrQ=="
   }
  }
 }
